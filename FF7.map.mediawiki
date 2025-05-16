@@ -1,0 +1,10 @@
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|-
+|0x00
+|2
+|CheckSum
+|}
