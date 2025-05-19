@@ -23,7 +23,7 @@ Total SIZE of MAP: 0x6900
 |- style="vertical-align:top;"
 |ARRAY856
 |0x222C
-|[[SPHEREGRIDNODE.map]]
+|[[FFXSPHEREGRIDNODE.map]]
 |'''Sphere Grid: Nodes'''
 |- style="vertical-align:top;"
 |VAR
@@ -77,7 +77,7 @@ Total SIZE of MAP: 0x6900
 |- style="vertical-align:top;"
 |ARRAY7
 |0x560E
-|[[CHARACTERINFO.map]]
+|[[FFXCHARACTERINFO.map]]
 |'''CHAR [[]] data;'''
 |- style="vertical-align:top;"
 |VAR
