@@ -1,0 +1,18 @@
+Total SIZE of MAP: 4
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0
+|2
+|'''ID'''<br />
+|- style="vertical-align:top;"
+|VAR
+|2
+|2
+|'''ZeroBytes'''
+|}
