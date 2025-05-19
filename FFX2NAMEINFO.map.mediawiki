@@ -1,0 +1,23 @@
+Total SIZE of MAP: 40
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0
+|38
+|'''Bytes'''<br />
+|- style="vertical-align:top;"
+|VAR
+|38
+|1
+|'''Unk26'''<br />
+|- style="vertical-align:top;"
+|VAR
+|39
+|1
+|'''WasRenamed'''
+|}
