@@ -1,0 +1,87 @@
+Total SIZE of MAP: 0x6900
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0x00
+|252
+|0x00 - 0xFB
+|- style="vertical-align:top;"
+|VAR
+|0xFC
+|4
+|'''PlayTime'''<br />0xFC - 0xFF
+|- style="vertical-align:top;"
+|VAR
+|0x100
+|8492
+|0x100 - 0x222B
+|- style="vertical-align:top;"
+|ARRAY856
+|0x222C
+|[[SPHEREGRIDNODE.map]]
+|'''Sphere Grid: Nodes'''
+|- style="vertical-align:top;"
+|VAR
+|0x28DC
+|5292
+|0x28DC - 0x3D87
+<br /> 3144: 1 => 0 (00) после очистки ноды на сетке...
+<br /> 312c: 167 => 125 (7D) судя по всему - текущая нода для Тидуса
+
+
+|- style="vertical-align:top;"
+|VAR
+|0x3D88
+|4
+|'''Gil'''<br />0x3D88 -
+|- style="vertical-align:top;"
+|VAR
+|0x3D8C
+|384
+|0x3D8C - 0x3F0B
+|- style="vertical-align:top;"
+|ARRAY112
+|0x3F0C
+|2
+|'''Items Counts'''
+|- style="vertical-align:top;"
+|VAR
+|0x3FEC
+|288
+|0x3FEC - 0x410B
+|- style="vertical-align:top;"
+|ARRAY112
+|0x410C
+|1
+|'''Items Counts'''
+|- style="vertical-align:top;"
+|VAR
+|0x417C
+|208
+|0x417C - 0x424B
+|- style="vertical-align:top;"
+|ARRAY139
+|0x424C
+|1
+|'''Monster Arena: Captured'''            
+|- style="vertical-align:top;"
+|VAR
+|0x42D7
+|4919
+|0x42D7 - 0x560D
+|- style="vertical-align:top;"
+|ARRAY7
+|0x560E
+|[[CHARACTERINFO.map]]
+|'''CHAR [[]] data;'''
+|- style="vertical-align:top;"
+|VAR
+|0x5A1A
+|0
+|0x5A1A - ...
+|}
