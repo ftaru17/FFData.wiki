@@ -37,7 +37,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x20
 |1
-|'''UNK__ENEMYCOUNT'''<br /> 20: 0 => 5 (05) ЛеБлан с двумя гунами в первой битве
+|'''UNK&#95;&#95;ENEMYCOUNT'''<br /> 20: 0 => 5 (05) ЛеБлан с двумя гунами в первой битве
 <br /> 20: 3 => 2 (02) вторая битва в турнире
 <br /> 20: 4 => 3 (03) битва в доках: толстый и тощий
 <br /> 20: 0 => 2 (02) битва в доках с ЛеБлан после ее переодевания
@@ -76,22 +76,22 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x40
 |2
-|'''UNK__ROOM1'''<br />
+|'''UNK&#95;&#95;ROOM1'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x42
 |2
-|'''UNK__ROOM2'''<br />
+|'''UNK&#95;&#95;ROOM2'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x44
 |2
-|'''UNK__ROOM3'''<br />
+|'''UNK&#95;&#95;ROOM3'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x46
 |2
-|'''UNK__ROOM4'''
+|'''UNK&#95;&#95;ROOM4'''
 |- style="vertical-align:top;"
 |VAR
 |0x48
@@ -191,22 +191,22 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x100
 |2
-|'''UNK__ROOM5'''<br />
+|'''UNK&#95;&#95;ROOM5'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x102
 |2
-|'''UNK__ROOM6'''<br />
+|'''UNK&#95;&#95;ROOM6'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x104
 |2
-|'''UNK__ROOM7'''<br />
+|'''UNK&#95;&#95;ROOM7'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x106
 |2
-|'''UNK__ROOM8'''
+|'''UNK&#95;&#95;ROOM8'''
 |- style="vertical-align:top;"
 |VAR
 |0x108
@@ -1656,7 +1656,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x3F8
 |4
-|'''UNK__ROOM__Gagazet1'''<br />ЯВНО МИНИМУМ 2 БАЙТА<br /> 3f8: 215 => 120 - меняются при переходах внутри пещеры во floating ruins
+|'''UNK&#95;&#95;ROOM&#95;&#95;Gagazet1'''<br />ЯВНО МИНИМУМ 2 БАЙТА<br /> 3f8: 215 => 120 - меняются при переходах внутри пещеры во floating ruins
 <br /> 3f8: 0 => 79 вошли в проход в миссии гагазет
 <br /> 3f8: 79 => 65 перешли в след.комнату
 <br /> 3f8: 65 => 45 вышли из прохода
@@ -1667,7 +1667,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x3FC
 |4
-|'''UNK__ROOM__Gagazet2'''<br /> 3fc: 4 => 26 - меняются при переходах внутри пещеры во floating ruins
+|'''UNK&#95;&#95;ROOM&#95;&#95;Gagazet2'''<br /> 3fc: 4 => 26 - меняются при переходах внутри пещеры во floating ruins
 <br /> 3fc: 0 => 68 вошли в проход в миссии гагазет
 <br /> 3fc: 68 => 3 перешли в след.комнату
 <br /> 3fc: 3 => 13 вышли из прохода
@@ -2095,7 +2095,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x4F5
 |55
-|'''UNK__0x4F5'''<br />SPReq 0x2C9 - 0x2FF - UNKNOWN (54 bytes) - 00 ..
+|'''UNK&#95;&#95;0x4F5'''<br />SPReq 0x2C9 - 0x2FF - UNKNOWN (54 bytes) - 00 ..
 |- style="vertical-align:top;"
 |ARRAY15
 |0x52C
@@ -2642,7 +2642,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0xCAC
 |4
-|'''GREENS__LastReplenishBattleCounter_Nutritive'''<br />
+|'''GREENS&#95;&#95;LastReplenishBattleCounter_Nutritive'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xCB0
@@ -2652,7 +2652,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0xCB4
 |4
-|'''GREENS__LastReplenishBattleCounter_Junk'''
+|'''GREENS&#95;&#95;LastReplenishBattleCounter_Junk'''
 |- style="vertical-align:top;"
 |ARRAY4
 |0xCB8
@@ -2893,47 +2893,47 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0xDC4
 |2
-|'''EXPERIMENTASSEMBLY__A__Attack'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;A&#95;&#95;Attack'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDC6
 |2
-|'''EXPERIMENTASSEMBLY__S__Attack'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;S&#95;&#95;Attack'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDC8
 |2
-|'''EXPERIMENTASSEMBLY__Z__Attack'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;Z&#95;&#95;Attack'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDCA
 |2
-|'''EXPERIMENTASSEMBLY__A__Defense'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;A&#95;&#95;Defense'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDCC
 |2
-|'''EXPERIMENTASSEMBLY__S__Defense'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;S&#95;&#95;Defense'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDCE
 |2
-|'''EXPERIMENTASSEMBLY__Z__Defense'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;Z&#95;&#95;Defense'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDD0
 |2
-|'''EXPERIMENTASSEMBLY__A__Special'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;A&#95;&#95;Special'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDD2
 |2
-|'''EXPERIMENTASSEMBLY__S__Special'''<br />
+|'''EXPERIMENTASSEMBLY&#95;&#95;S&#95;&#95;Special'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0xDD4
 |2
-|'''EXPERIMENTASSEMBLY__Z__Special'''
+|'''EXPERIMENTASSEMBLY&#95;&#95;Z&#95;&#95;Special'''
 |- style="vertical-align:top;"
 |VAR
 |0xDD6
@@ -3429,7 +3429,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x1159
 |51
-|'''UNK__0x1159'''
+|'''UNK&#95;&#95;0x1159'''
 |- style="vertical-align:top;"
 |VAR
 |0x118C
@@ -3636,12 +3636,12 @@ Total SIZE of MAP: 0x166A0
 |ARRAY8
 |0x11E8
 |1
-|'''CC__CREATURE[]__UnknownByte'''<br />11e8: 0 => 2 (02) дали Братца
+|'''CC&#95;&#95;CREATURE[]&#95;&#95;UnknownByte'''<br />11e8: 0 => 2 (02) дали Братца
 |- style="vertical-align:top;"
 |VAR
 |0x11F0
 |1
-|'''UNK__0x11F0'''<br /> .fc4: 0 => 1 и 1 -> 0 пойман Shantak in miihen&#124;после приема опять в 1
+|'''UNK&#95;&#95;0x11F0'''<br /> .fc4: 0 => 1 и 1 -> 0 пойман Shantak in miihen&#124;после приема опять в 1
 <br /> .fc4: 1 => 2 и 2 => 1  пойман divebeak in miihen&#124;после приема опять в 2; 2=>1=>2 открытие меню СС после загрузки 
 <br /> .fc4: 0 => 1 пойман первый монстр за ход
 <br /> .fc4: 1 => 2 пойман второй монстр за ход
@@ -3690,7 +3690,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x120D
 |1
-|'''CC__ReleasedCount'''<br />КОЛИЧЕСТВО ОТПУЩЕННЫХ❗RELEASED COUNT или нет<br /> 120d: 0 => 1 (01) СС&#124;дали Братца
+|'''CC&#95;&#95;ReleasedCount'''<br />КОЛИЧЕСТВО ОТПУЩЕННЫХ❗RELEASED COUNT или нет<br /> 120d: 0 => 1 (01) СС&#124;дали Братца
 
 |- style="vertical-align:top;"
 |VAR
@@ -3704,7 +3704,7 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x120F
 |36
-|'''UNK__0x120F'''
+|'''UNK&#95;&#95;0x120F'''
 |- style="vertical-align:top;"
 |VAR
 |0x1233
@@ -3770,12 +3770,12 @@ Total SIZE of MAP: 0x166A0
 |VAR
 |0x781C
 |4
-|'''GENERAL__Unk75F0'''<br />
+|'''GENERAL&#95;&#95;Unk75F0'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x7820
 |4
-|'''GENERAL__Unk75F4'''<br />
+|'''GENERAL&#95;&#95;Unk75F4'''<br />
 |- style="vertical-align:top;"
 |VAR
 |0x7824
