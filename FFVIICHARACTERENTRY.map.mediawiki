@@ -190,12 +190,12 @@ Total SIZE of MAP: 132
 |- style="vertical-align:top;"
 |ARRAY8
 |64
-|[[MATERIASLOT.map]]
+|[[FFVIIMATERIASLOT.map]]
 |
 |- style="vertical-align:top;"
 |ARRAY8
 |96
-|[[MATERIASLOT.map]]
+|[[FFVIIMATERIASLOT.map]]
 |
 |- style="vertical-align:top;"
 |VAR
