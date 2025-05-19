@@ -1,0 +1,253 @@
+Total SIZE of MAP: 0x94
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0
+|2
+|'''unk0'''<br />
+|- style="vertical-align:top;"
+|VAR
+|2
+|4
+|'''BaseHP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|6
+|4
+|'''BaseMP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|10
+|1
+|'''BaseSTR'''<br />
+|- style="vertical-align:top;"
+|VAR
+|11
+|1
+|'''BaseDEF'''<br />
+|- style="vertical-align:top;"
+|VAR
+|12
+|1
+|'''BaseMAG'''<br />
+|- style="vertical-align:top;"
+|VAR
+|13
+|1
+|'''BaseMDF'''<br />
+|- style="vertical-align:top;"
+|VAR
+|14
+|1
+|'''BaseAGI'''<br />
+|- style="vertical-align:top;"
+|VAR
+|15
+|1
+|'''BaseLCK'''<br />
+|- style="vertical-align:top;"
+|VAR
+|16
+|1
+|'''BaseEVA'''<br />
+|- style="vertical-align:top;"
+|VAR
+|17
+|1
+|'''BaseACC'''<br />
+|- style="vertical-align:top;"
+|VAR
+|18
+|4
+|'''APTotal'''<br />
+|- style="vertical-align:top;"
+|VAR
+|22
+|4
+|'''APCurrent'''<br />
+|- style="vertical-align:top;"
+|VAR
+|26
+|4
+|'''CurrentHP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|30
+|4
+|'''CurrentMP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|34
+|4
+|'''CurrentHPMax'''<br />
+|- style="vertical-align:top;"
+|VAR
+|38
+|4
+|'''CurrentMPMax'''<br />
+|- style="vertical-align:top;"
+|VAR
+|42
+|1
+|'''InParty'''<br />
+|- style="vertical-align:top;"
+|VAR
+|43
+|1
+|'''EquippedWeapon'''<br />
+|- style="vertical-align:top;"
+|VAR
+|44
+|1
+|'''EquippedArmor'''<br />
+|- style="vertical-align:top;"
+|VAR
+|45
+|1
+|'''CurrentSTR'''<br />
+|- style="vertical-align:top;"
+|VAR
+|46
+|1
+|'''CurrentDEF'''<br />
+|- style="vertical-align:top;"
+|VAR
+|47
+|1
+|'''CurrentMAG'''<br />
+|- style="vertical-align:top;"
+|VAR
+|48
+|1
+|'''CurrentMDF'''<br />
+|- style="vertical-align:top;"
+|VAR
+|49
+|1
+|'''CurrentAGI'''<br />
+|- style="vertical-align:top;"
+|VAR
+|50
+|1
+|'''CurrentLCK'''<br />
+|- style="vertical-align:top;"
+|VAR
+|51
+|1
+|'''CurrentEVA'''<br />
+|- style="vertical-align:top;"
+|VAR
+|52
+|1
+|'''CurrentACC'''<br />
+|- style="vertical-align:top;"
+|VAR
+|53
+|1
+|'''PoisonDamage'''<br />
+|- style="vertical-align:top;"
+|VAR
+|54
+|1
+|'''OverdriveMode'''<br />
+|- style="vertical-align:top;"
+|VAR
+|55
+|1
+|'''OverdriveGauge'''<br />
+|- style="vertical-align:top;"
+|VAR
+|56
+|1
+|'''OverdriveMax'''<br />
+|- style="vertical-align:top;"
+|VAR
+|57
+|1
+|'''SphereLevelCurrent'''<br />
+|- style="vertical-align:top;"
+|VAR
+|58
+|1
+|'''SphereLevelTotal'''<br />тупо количество операций перемещения по сетке, &#33;&#33;ограничено 101
+|- style="vertical-align:top;"
+|VAR
+|59
+|13
+|'''AbilityMask'''<br />
+|- style="vertical-align:top;"
+|VAR
+|72
+|1
+|'''Unk72'''<br />
+|- style="vertical-align:top;"
+|VAR
+|73
+|1
+|'''Unk73'''<br />
+|- style="vertical-align:top;"
+|VAR
+|74
+|1
+|'''Unk74'''<br />
+|- style="vertical-align:top;"
+|VAR
+|75
+|1
+|'''Unk75'''<br />
+|- style="vertical-align:top;"
+|VAR
+|76
+|1
+|'''Unk76'''<br />
+|- style="vertical-align:top;"
+|VAR
+|77
+|1
+|'''Unk77'''<br />
+|- style="vertical-align:top;"
+|VAR
+|78
+|4
+|'''TotalBattles'''<br />
+|- style="vertical-align:top;"
+|VAR
+|82
+|4
+|'''TotalKills'''<br />
+|- style="vertical-align:top;"
+|VAR
+|86
+|4
+|'''TotalDeaths'''<br />
+|- style="vertical-align:top;"
+|VAR
+|90
+|4
+|'''TotalCriticalStriked'''<br />
+|- style="vertical-align:top;"
+|ARRAY20
+|94
+|2
+|'''OverdriveModesCounter[]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|134
+|3
+|'''OverdrivesMask'''<br />
+|- style="vertical-align:top;"
+|VAR
+|137
+|9
+|'''Unk137'''<br />
+|- style="vertical-align:top;"
+|VAR
+|146
+|2
+|'''Unk146'''<br />
+|}
