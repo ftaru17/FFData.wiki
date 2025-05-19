@@ -1,0 +1,68 @@
+Total SIZE of MAP: 16
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0
+|2
+|'''Sprint'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|2
+|2
+|'''MaxSprint'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|4
+|2
+|'''Run'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|6
+|2
+|'''MaxRun'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|8
+|1
+|'''STAT8'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|9
+|1
+|'''Coop'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|10
+|1
+|'''Int'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|11
+|1
+|'''STAT11'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|12
+|1
+|'''STAT12'''<br />(https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|- style="vertical-align:top;"
+|VAR
+|13
+|1
+|'''Win'''<br />
+|- style="vertical-align:top;"
+|VAR
+|14
+|1
+|'''Gender'''<br />
+|- style="vertical-align:top;"
+|VAR
+|15
+|1
+|'''Color'''<br />
+|}
