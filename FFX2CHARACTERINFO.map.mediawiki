@@ -1,0 +1,318 @@
+Total SIZE of MAP: 128
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0
+|2
+|'''Unk_s0'''<br />
+|- style="vertical-align:top;"
+|VAR
+|2
+|2
+|'''Unk_s2'''<br />
+|- style="vertical-align:top;"
+|VAR
+|4
+|4
+|'''BonusHP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|8
+|4
+|'''BonusMP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|12
+|1
+|'''BonusSTR'''<br />
+|- style="vertical-align:top;"
+|VAR
+|13
+|1
+|'''BonusVIT'''<br />
+|- style="vertical-align:top;"
+|VAR
+|14
+|1
+|'''BonusMAG'''<br />
+|- style="vertical-align:top;"
+|VAR
+|15
+|1
+|'''BonusMDF'''<br />
+|- style="vertical-align:top;"
+|VAR
+|16
+|1
+|'''BonusAGI'''<br />
+|- style="vertical-align:top;"
+|VAR
+|17
+|1
+|'''BonusLCK'''<br />
+|- style="vertical-align:top;"
+|VAR
+|18
+|1
+|'''BonusEVA'''<br />
+|- style="vertical-align:top;"
+|VAR
+|19
+|1
+|'''BonusACC'''<br />
+|- style="vertical-align:top;"
+|VAR
+|20
+|4
+|'''CurrentAP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|24
+|4
+|'''NextLvlAP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|28
+|4
+|'''HP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|32
+|4
+|'''MP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|36
+|4
+|'''HPMax'''<br />
+|- style="vertical-align:top;"
+|VAR
+|40
+|4
+|'''MPMax'''<br />
+|- style="vertical-align:top;"
+|VAR
+|44
+|1
+|'''InParty'''<br />
+|- style="vertical-align:top;"
+|VAR
+|45
+|1
+|'''STR'''<br />
+|- style="vertical-align:top;"
+|VAR
+|46
+|1
+|'''VIT'''<br />
+|- style="vertical-align:top;"
+|VAR
+|47
+|1
+|'''MAG'''<br />
+|- style="vertical-align:top;"
+|VAR
+|48
+|1
+|'''MDF'''<br />
+|- style="vertical-align:top;"
+|VAR
+|49
+|1
+|'''AGI'''<br />
+|- style="vertical-align:top;"
+|VAR
+|50
+|1
+|'''ACC'''<br />
+|- style="vertical-align:top;"
+|VAR
+|51
+|1
+|'''EVA'''<br />
+|- style="vertical-align:top;"
+|VAR
+|52
+|1
+|'''LCK'''<br />
+|- style="vertical-align:top;"
+|VAR
+|53
+|1
+|'''Level'''<br />
+|- style="vertical-align:top;"
+|VAR
+|54
+|1
+|'''Dress'''<br />
+|- style="vertical-align:top;"
+|VAR
+|55
+|1
+|'''CanEquip'''<br />
+|- style="vertical-align:top;"
+|VAR
+|56
+|1
+|'''Garment'''<br />
+|- style="vertical-align:top;"
+|VAR
+|57
+|1
+|'''Unk_b57'''<br />
+|- style="vertical-align:top;"
+|VAR
+|58
+|2
+|'''Accessory1'''<br />
+|- style="vertical-align:top;"
+|VAR
+|60
+|2
+|'''Accessory2'''<br />
+|- style="vertical-align:top;"
+|VAR
+|62
+|2
+|'''Unk_s62'''<br />
+|- style="vertical-align:top;"
+|VAR
+|64
+|4
+|'''TotalFlee'''<br />
+|- style="vertical-align:top;"
+|VAR
+|68
+|4
+|'''TotalKill'''<br />
+|- style="vertical-align:top;"
+|VAR
+|72
+|4
+|'''TotalDeath'''<br />
+|- style="vertical-align:top;"
+|VAR
+|76
+|4
+|'''StatusMask'''<br />
+|- style="vertical-align:top;"
+|VAR
+|80
+|5
+|'''AutoAbilitiesMask'''<br />
+|- style="vertical-align:top;"
+|VAR
+|85
+|1
+|'''Unk_b85'''<br />
+|- style="vertical-align:top;"
+|VAR
+|86
+|1
+|'''Dress2'''<br />
+|- style="vertical-align:top;"
+|VAR
+|87
+|1
+|'''Unk_b87'''<br />
+|- style="vertical-align:top;"
+|VAR
+|88
+|2
+|'''Unk_s88'''<br />
+|- style="vertical-align:top;"
+|VAR
+|90
+|2
+|'''Unk_s90'''<br />
+|- style="vertical-align:top;"
+|VAR
+|92
+|2
+|'''Unk_s92'''<br />
+|- style="vertical-align:top;"
+|VAR
+|94
+|2
+|'''Unk_s94'''<br />
+|- style="vertical-align:top;"
+|VAR
+|96
+|2
+|'''Unk_s96'''<br />
+|- style="vertical-align:top;"
+|VAR
+|98
+|2
+|'''Unk_s98'''<br />
+|- style="vertical-align:top;"
+|VAR
+|100
+|2
+|'''Unk_s100'''<br />
+|- style="vertical-align:top;"
+|VAR
+|102
+|2
+|'''Unk_s102'''<br />
+|- style="vertical-align:top;"
+|VAR
+|104
+|2
+|'''Unk_s104'''<br />
+|- style="vertical-align:top;"
+|VAR
+|106
+|2
+|'''Unk_s106'''<br />
+|- style="vertical-align:top;"
+|VAR
+|108
+|2
+|'''Unk_s108'''<br />
+|- style="vertical-align:top;"
+|VAR
+|110
+|2
+|'''Unk_s110'''<br />
+|- style="vertical-align:top;"
+|VAR
+|112
+|2
+|'''Unk_s112'''<br />
+|- style="vertical-align:top;"
+|VAR
+|114
+|2
+|'''Unk_s114'''<br />
+|- style="vertical-align:top;"
+|VAR
+|116
+|2
+|'''Unk_s116'''<br />
+|- style="vertical-align:top;"
+|VAR
+|118
+|2
+|'''Unk_s118'''<br />
+|- style="vertical-align:top;"
+|VAR
+|120
+|2
+|'''CreatureId'''<br />
+|- style="vertical-align:top;"
+|VAR
+|122
+|1
+|'''Size'''<br />
+|- style="vertical-align:top;"
+|VAR
+|123
+|5
+|'''Unk_123'''<br />
+|}
