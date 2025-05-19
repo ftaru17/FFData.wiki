@@ -1,0 +1,63 @@
+Total SIZE of MAP: 68
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0
+|12
+|'''NAME'''<br />
+|- style="vertical-align:top;"
+|VAR
+|12
+|4
+|'''EXP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|16
+|1
+|'''unk_b16'''<br />
+|- style="vertical-align:top;"
+|VAR
+|17
+|1
+|'''AVAILABLE'''<br />
+|- style="vertical-align:top;"
+|VAR
+|18
+|2
+|'''HP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|20
+|16
+|'''ABILITYMask'''<br />15th byte has 3 bits only, 16th is 0
+|- style="vertical-align:top;"
+|ARRAY24
+|36
+|1
+|'''ABILITYPROGRESS[]'''<br />GF, Magic, Item == 1/1, Draw - not presents at all
+|- style="vertical-align:top;"
+|VAR
+|60
+|2
+|'''Kills'''<br />
+|- style="vertical-align:top;"
+|VAR
+|62
+|2
+|'''Deaths'''<br />
+|- style="vertical-align:top;"
+|VAR
+|64
+|1
+|'''ABILITYLEARNING'''<br />
+|- style="vertical-align:top;"
+|VAR
+|65
+|3
+|'''ErasedStartedAbilityMask'''<br />
+|}
