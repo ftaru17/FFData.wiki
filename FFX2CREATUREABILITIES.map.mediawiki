@@ -1,0 +1,38 @@
+Total SIZE of MAP: 3640
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|ARRAY4
+|0
+|2
+|'''LearnedCommand[]'''<br />
+|- style="vertical-align:top;"
+|ARRAY4
+|8
+|2
+|'''LearnedAutoAbility[]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|16
+|180
+|'''LearnedAbilitiesMask'''<br />
+|- style="vertical-align:top;"
+|ARRAY8
+|196
+|[[FFX2CREATUREABILITYINFO.map]]
+|'''COMMAND[]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|3268
+|371
+|'''KilledEnemyMask'''<br />
+|- style="vertical-align:top;"
+|VAR
+|3639
+|1
+|'''Unk3639'''<br />
+|}
