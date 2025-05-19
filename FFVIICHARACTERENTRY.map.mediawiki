@@ -9,197 +9,195 @@ Total SIZE of MAP: 132
 |VAR
 |0
 |1
-|
+|'''Enemy'''<br />
 |- style="vertical-align:top;"
 |VAR
 |1
 |1
-|
+|'''Level'''<br />
 |- style="vertical-align:top;"
 |VAR
 |2
 |1
-|
+|'''STR'''<br />
 |- style="vertical-align:top;"
 |VAR
 |3
 |1
-|
+|'''VIT'''<br />
 |- style="vertical-align:top;"
 |VAR
 |4
 |1
-|
+|'''MAG'''<br />
 |- style="vertical-align:top;"
 |VAR
 |5
 |1
-|
+|'''SPR'''<br />
 |- style="vertical-align:top;"
 |VAR
 |6
 |1
-|
+|'''DEX'''<br />
 |- style="vertical-align:top;"
 |VAR
 |7
 |1
-|
+|'''LCK'''<br />
 |- style="vertical-align:top;"
 |VAR
 |8
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|'''STRBonus'''<br />( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |9
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|'''VITBonus'''<br />( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |10
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|'''MAGBonus'''<br />( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |11
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|'''SPRBonus'''<br />( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |12
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|'''DEXBonus'''<br />( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |13
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|'''LCKBonus'''<br />( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |14
 |1
-|
+|'''LimitLevel'''<br />
 |- style="vertical-align:top;"
 |VAR
 |15
 |1
-|
+|'''LimitGauge'''<br />
 |- style="vertical-align:top;"
 |VAR
 |16
 |12
-|
+|'''NameBytes'''<br />
 |- style="vertical-align:top;"
 |VAR
 |28
 |1
-|
+|'''Weapon'''<br />
 |- style="vertical-align:top;"
 |VAR
 |29
 |1
-|
+|'''Armor'''<br />
 |- style="vertical-align:top;"
 |VAR
 |30
 |1
-|
+|'''Accessory'''<br />
 |- style="vertical-align:top;"
 |VAR
 |31
 |1
-|0x20 = ярость
+|'''Status'''<br />0x20 = ярость
 |- style="vertical-align:top;"
 |VAR
 |32
 |1
-|
+|'''Row'''<br />
 |- style="vertical-align:top;"
 |VAR
 |33
 |1
-|
+|'''ExpProgressX64th'''<br />
 |- style="vertical-align:top;"
 |VAR
 |34
 |2
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
+|'''LearnedLimitsMask'''<br />( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |36
 |2
-|
+|'''KillCounter'''<br />
 |- style="vertical-align:top;"
 |VAR
 |38
 |2
-|
+|'''LimitLevel1Counter'''<br />
 |- style="vertical-align:top;"
 |VAR
 |40
 |2
-|
+|'''LimitLevel2Counter'''<br />
 |- style="vertical-align:top;"
 |VAR
 |42
 |2
-|
+|'''LimitLevel3Counter'''<br />
 |- style="vertical-align:top;"
 |VAR
 |44
 |2
-|
+|'''CurrentHP'''<br />
 |- style="vertical-align:top;"
 |VAR
 |46
 |2
-|
+|'''MaxHP'''<br />
 |- style="vertical-align:top;"
 |VAR
 |48
 |2
-|
+|'''CurrentMP'''<br />
 |- style="vertical-align:top;"
 |VAR
 |50
 |2
-|
-
+|'''MaxMP'''
 |- style="vertical-align:top;"
 |VAR
 |52
 |4
-|
-
+|'''Unk52'''
 |- style="vertical-align:top;"
 |VAR
 |56
 |2
-|
+|'''TotalMaxHP'''<br />
 |- style="vertical-align:top;"
 |VAR
 |58
 |2
-|
+|'''TotalMaxMP'''<br />
 |- style="vertical-align:top;"
 |VAR
 |60
 |4
-|
+|'''EXP'''<br />
 |- style="vertical-align:top;"
 |ARRAY8
 |64
 |[[FFVIIMATERIASLOT.map]]
-|
+|'''WeaponMateria[]'''<br />
 |- style="vertical-align:top;"
 |ARRAY8
 |96
 |[[FFVIIMATERIASLOT.map]]
-|
+|'''ArmorMateria[]'''<br />
 |- style="vertical-align:top;"
 |VAR
 |128
 |4
-|
+|'''NextLevelLeftEXP'''<br />
 |}
