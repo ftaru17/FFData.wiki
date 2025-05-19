@@ -49,32 +49,32 @@ Total SIZE of MAP: 132
 |VAR
 |8
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap&VerticalLine;Save_Memory_Bank_1.2F2 )
+|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |9
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap&VerticalLine;Save_Memory_Bank_1.2F2 )
+|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |10
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap&VerticalLine;Save_Memory_Bank_1.2F2 )
+|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |11
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap&VerticalLine;Save_Memory_Bank_1.2F2 )
+|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |12
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap&VerticalLine;Save_Memory_Bank_1.2F2 )
+|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |13
 |1
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap&VerticalLine;Save_Memory_Bank_1.2F2 )
+|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |14
@@ -109,7 +109,7 @@ Total SIZE of MAP: 132
 |VAR
 |31
 |1
-|0x20 = ÿðîñòü
+|0x20 = ярость
 |- style="vertical-align:top;"
 |VAR
 |32
@@ -124,7 +124,7 @@ Total SIZE of MAP: 132
 |VAR
 |34
 |2
-|( https:wiki.ffrtt.ru/index.php/FF7/Savemap&VerticalLine;Save_Memory_Bank_1.2F2 )
+|( https:wiki.ffrtt.ru/index.php/FF7/Savemap )
 |- style="vertical-align:top;"
 |VAR
 |36
