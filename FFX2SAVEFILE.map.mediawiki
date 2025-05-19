@@ -1,0 +1,4061 @@
+Total SIZE of MAP: 0x166A0
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0x00
+|32
+|
+
+<br /> 08: 0 => 13 (0D)
+
+<br /> 0x0C SAVESLOT, Story percent
+<br /> 0x0D SAVESLOT, Yuna dress
+<br /> 0x0E SAVESLOT, Rikku dress
+<br /> 0x0F SAVESLOT, Pain dress
+<br /> 0x10 SAVESLOT, playtime in seconds
+
+<br /> 14: 0 => 1 (01) ЛеБлан зовет гунов
+<br /> 14: 1 => 0 (00) ЛеБлан зовет гунов
+<br /> 14: 0 => 1(01) первая битва в доках
+<br /> 14: 1 => 0(00) первая битва в доках
+
+<br /> 18: 0 => 16 (10)
+<br /> 19: 0 => 104 (68)
+<br /> 1a: 0 => 84 (54)
+<br /> 1b: 0 => 8 (08)
+<br /> 1c: 0 => 32 (20)
+<br /> 1d: 0 => 64 (40)
+<br /> 1e: 0 => 86 (56)
+<br /> 1f: 0 => 8 (08)
+
+|- style="vertical-align:top;"
+|VAR
+|0x20
+|1
+|'''UNK__ENEMYCOUNT'''<br /> 20: 0 => 5 (05) ЛеБлан с двумя гунами в первой битве
+<br /> 20: 3 => 2 (02) вторая битва в турнире
+<br /> 20: 4 => 3 (03) битва в доках: толстый и тощий
+<br /> 20: 0 => 2 (02) битва в доках с ЛеБлан после ее переодевания
+
+|- style="vertical-align:top;"
+|VAR
+|0x21
+|31
+|
+
+<br /> 24: 0 => 16 (10)
+<br /> 25: 0 => 16 (10)
+<br /> 26: 0 => 127 (7F)
+<br /> 27: 0 => 86 (56)
+
+<br /> 24: 0 => 192 (C0) начали турнир
+<br /> 25: 0 => 242(F2) начали турнир
+<br /> 26: 0 => 249(F9) начали турнир
+<br /> 27: 0 => 102(66) начали турнир
+
+<br /> 24: 192 => 0 (00) выиграли матч
+<br /> 25: 242 => 0(00) выиграли матч
+<br /> 26: 249 => 0(00) выиграли матч
+<br /> 27: 102 => 0(00) выиграли матч
+
+<br /> 24: 0 => 224(E0) битва с ЛеБлан после ее переодевания
+<br /> 25: 0 => 115(73) битва с ЛеБлан после ее переодевания
+<br /> 26: 0 => 63(3F) битва с ЛеБлан после ее переодевания
+<br /> 27: 0 => 76(4C) битва с ЛеБлан после ее переодевания
+<br /> 24: 224 => 0(00) битва с ЛеБлан после ее переодевания
+<br /> 25: 115 => 0(00) битва с ЛеБлан после ее переодевания
+<br /> 26: 63 => 0(00) битва с ЛеБлан после ее переодевания
+<br /> 27: 76 => 0(00) битва с ЛеБлан после ее переодевания
+
+|- style="vertical-align:top;"
+|VAR
+|0x40
+|2
+|'''UNK__ROOM1'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x42
+|2
+|'''UNK__ROOM2'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x44
+|2
+|'''UNK__ROOM3'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x46
+|2
+|'''UNK__ROOM4'''
+|- style="vertical-align:top;"
+|VAR
+|0x48
+|180
+|
+
+<br /> 4c: 0 => 3(03) возврат из СС
+
+<br /> 4e: 0 => 42 (2A)
+<br /> 4e: 42 => 43 (2B) дали управление Рикку
+<br /> 4e: 43 => 44 (2C) перешли во вторую зону доков
+<br /> 4e: 45 => 0(00) мульт танцующей Юны
+<br /> 4e: 0 => 45 (2D) ...
+<br /> 4e: 45 => 210 (D2) летит кораблик
+<br /> 4e: 210 => 211(D3) первая сценка на Цельсии
+<br /> 4e: 211 => 0(00) вход с СС
+<br /> 4e: 0 => 211(D3) возврат из СС
+
+<br /> 52: 0 => 15 (0F) дали управление Рикку
+<br /> 52: 15 => 0 (00) перешли во вторую зону доков
+<br /> 52: 15 => 0 (00) вышли из bsim
+<br /> 52: 0 => 15 (0F) вышли из турнира
+<br /> 52: 0 => 15(0F) вход с СС
+<br /> 52: 15 => 0(00) возврат в СС
+<br /> 52: 0 => 15(0F) возврат из СС
+
+<br /> 53: 0 => 2 (02)
+
+<br /> 61: 0 => 255 (FF)
+
+<br /> 62: 0 => 255 (FF)
+
+<br /> 63: 0 => 255 (FF)
+
+<br /> 6b: 1 => 0 (00) НОВАЯ ИГРА
+<br /> 6b: 0 => 1 (01)
+
+<br /> 74: 0 => 4 (04) интро Пэйн
+
+<br /> a2: 0 => 64(40) интро Пэйн
+
+<br /> e8: 255 => 11 (0B) вышли из bsim
+<br /> e8: 11 => 255 (FF) вышли из турнира
+<br /> e8: 0 => 255 (FF) мульт танцующей Юны
+<br /> e8: 255 => 15(0F) первая сценка на Цельсии
+<br /> e8: 15 => 255(FF) вход с СС
+
+<br /> e9: 255 => 0(00) вышли из bsim
+<br /> e9: 0 => 255(FF) вышли из турнира
+<br /> e9: 0 => 255(FF) мульт танцующей Юны
+<br /> e9: 255 => 0(00) первая сценка на Цельсии
+<br /> e9: 0 => 255(FF) вход с СС
+
+<br /> ea: 255 => 0(00) вышли из bsim
+<br /> ea: 0 => 255(FF) вышли из турнира
+<br /> ea: 0 => 255(FF) мульт танцующей Юны
+<br /> ea: 255 => 0(00) первая сценка на Цельсии
+<br /> ea: 0 => 255(FF) вход с СС
+
+<br /> eb: 255 => 0(00) вышли из bsim
+<br /> eb: 0 => 255(FF) вышли из турнира
+<br /> eb: 0 => 255(FF) мульт танцующей Юны
+<br /> eb: 255 => 0(00) первая сценка на Цельсии
+<br /> eb: 0 => 255(FF) вход с СС
+
+<br /> ed: 0 => 1 (01) при незагруженной игре
+<br /> ee: 0 => 2 (02) при незагруженной игре
+<br /> ef: 0 => 3 (03) при незагруженной игре
+<br /> f0: 0 => 4 (04) при незагруженной игре
+<br /> f1: 0 => 5 (05) при незагруженной игре
+<br /> f2: 0 => 6 (06) при незагруженной игре
+<br /> f3: 0 => 7 (07) при незагруженной игре
+
+<br /> f8: 4 => 0(00) вход с СС
+<br /> f8: 0 => 3(03) возврат из СС
+<br /> f8: 3 => 4 (04) сфера сохранения
+
+<br /> fa: 0 => 30(1E) мульт танцующей Юны
+<br /> fa: 30 => 206 (CE) летит кораблик
+<br /> fa: 206 => 182(B6) первая сценка на Цельсии
+<br /> fa: 182 => 95(5F) вход с СС
+<br /> fa: 95 => 146(92) вход в TrapCrerature
+<br /> fa: 146 => 95(5F) возврат в СС
+<br /> fa: 95 => 182(B6) возврат из СС
+
+<br /> fb: 0 => 1(01) мульт танцующей Юны
+<br /> fb: 1 => 0(00) летит кораблик
+<br /> fb: 0 => 1(01) вход с СС
+<br /> fb: 1 => 0(00) возврат из СС
+
+|- style="vertical-align:top;"
+|VAR
+|0xFC
+|4
+|'''PlayTime'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x100
+|2
+|'''UNK__ROOM5'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x102
+|2
+|'''UNK__ROOM6'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x104
+|2
+|'''UNK__ROOM7'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x106
+|2
+|'''UNK__ROOM8'''
+|- style="vertical-align:top;"
+|VAR
+|0x108
+|292
+|
+
+<br /> 110: 0 => 2 (02) при незагруженной игре
+
+<br /> 10c: 0 => 3(03) возврат из СС
+
+<br /> 128: 1 => 0 (00) вышли из bsim
+<br /> 128: 0 => 1 (01) вышли из bsim
+
+<br /> 15c: 0 => 255(FF) НОВАЯ ИГРА
+<br /> 15c: 255 => 184(B8) побили ЛеБлан
+<br /> 15c: 184 => 255(FF) ЛеБлан сбежала, сценка на лестнице в доки
+<br /> 15c: 255 => 185(B9) ЛеБлан сбежала, сценка на лестнице в доки
+<br /> 15c: 185 => 255(FF) дали управление Рикку
+<br /> 15c: 255 => 187(BB) третий док, сценка с Юной, толстым и тощим
+<br /> 15c: 187 => 255 (FF) мульт танцующей Юны
+<br /> 15c: 255 => 182 (B6) летит кораблик
+<br /> 15c: 182 => 255(FF) первая сценка на Цельсии
+<br /> 15c: 255 => 182 (B6) первая сценка на Цельсии
+<br /> 15c: 182 => 255(FF) вход с СС
+
+<br /> 15d: 0 => 255(FF) НОВАЯ ИГРА
+<br /> 15d: 255 => 0(00) побили ЛеБлан
+<br /> 15d: 0 => 255(FF) ЛеБлан сбежала, сценка на лестнице в доки
+<br /> 15d: 255 => 0(00) ЛеБлан сбежала, сценка на лестнице в доки
+<br /> 15d: 0 => 255(FF) дали управление Рикку
+<br /> 15d: 255 => 0(00) третий док, сценка с Юной, толстым и тощим
+<br /> 15d: 0 => 255(FF) мульт танцующей Юны
+<br /> 15d: 255 => 0 (00) летит кораблик
+<br /> 15d: 0 => 255(FF) первая сценка на Цельсии
+<br /> 15d: 255 => 0(00) первая сценка на Цельсии
+<br /> 15d: 0 => 255(FF) вход с СС
+
+<br /> 164: 0 => 5(05) побили ЛеБлан
+<br /> 164: 0 => 5(05) ЛеБлан сбежала, сценка на лестнице в доки
+<br /> 164: 5 => 4 (04) ЛеБлан сбежала, сценка на лестнице в доки
+<br /> 164: 4 => 0 (00) ЛеБлан сбежала, сценка на лестнице в доки
+<br /> 164: 5 => 0 (00) дали управление Рикку
+<br /> 164: 0 => 5 (05) третий док, сценка с Юной, толстым и тощим
+<br /> 164: 5 => 4 (04) мульт YRP в доках
+<br /> 164: 5 => 4 (04) ЛеБлан переодевается в домашнее-)
+<br /> 164: 4 => 0 (00) мульт танцующей Юны
+<br /> 164: 0 => 5 (05) летит кораблик
+<br /> 164: 5 => 4(04) первая сценка на Цельсии
+<br /> 164: 4 => 0(00) первая сценка на Цельсии
+<br /> 164: 0 => 13(0D) первая сценка на Цельсии
+<br /> 164: 13 => 12 (0C) Шинра объявляет о Creature Creator
+<br /> 164: 12 => 0(00) вход с СС
+
+<br /> 166: 0 => 1 (01) Пэйн понтуется
+<br /> 166: 1 => 0 (00) Пэйн понтуется
+<br /> 166: 0 => 1 (01) ЛеБлан понтуется
+<br /> 166: 1 => 0 (00) ЛеБлан понтуется
+<br /> 166: 0 => 1 (01) Юна понтуется в доках
+
+<br /> 168: 0 => 1 (01) что-то тикает в начале первого боя
+<br /> 168: 1 => 2(02) что-то тикает в начале первого боя
+<br /> 168: 2 => 3(03) что-то тикает в начале первого боя
+<br /> 168: 3 => 4(04) что-то тикает в начале первого боя
+<br /> 168: 4 => 5(05) что-то тикает в начале первого боя
+<br /> 168: 5 => 6(06) что-то тикает в начале первого боя
+<br /> 168: 8 => 0 (00) сбросилось после боя с ЛеБлан
+<br /> 168: 0 => 1 => 1 => 0 (01) пошло с начала в сценке на лестнице в доки
+<br /> 168: 1 => 2 (02) ... первая битва в доках
+<br /> 168: 1 => 0 (00) вторая зона доков
+<br /> 168: 0 => 1 (01) вторая зона доков
+<br /> 168 ...
+<br /> 168: 8 => 22 (16) первая битва с толстым и тощим
+<br /> 168: 22 => 9 (09) пришла ЛеБлан
+
+<br /> 178: 0 => 13 (0D) НОВАЯ ИГРА
+<br /> 179: 0 => 2 (02) НОВАЯ ИГРА
+<br /> 17c: 0 => 116 (74) НОВАЯ ИГРА
+<br /> 17d: 0 => 245 (F5) НОВАЯ ИГРА
+<br /> 17e: 0 => 251 (FB) НОВАЯ ИГРА
+<br /> 17f: 0 => 10 (0A) НОВАЯ ИГРА
+<br /> 188: 0 => 1 (01) НОВАЯ ИГРА
+
+|- style="vertical-align:top;"
+|VAR
+|0x22C
+|1
+| 22c : 0 => 8 - карта, после обучения про хотспоты
+<br /> 22c : 0 => 8 - карта, после обучения про хотспоты
+<br /> 22c: 8 => 9 - карта, 9%&#33;, 3 хотспота: Бисайд, Занарканд, Биканель
+<br /> 22c: 9 => 8 - карта, осталось 2 хотспота: Бисайд, Занарканд
+
+|- style="vertical-align:top;"
+|VAR
+|0x22D
+|1
+| 22d: 0 => 1 О`ака выбежал из-за спины на озере Макалания
+<br /> 22d: 0 => 1 О`ака выбежал из-за спины на озере Макалания
+
+|- style="vertical-align:top;"
+|VAR
+|0x22E
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x22F
+|1
+| 22f: 0 => 8 первый раз пришли к агенству Рина/О`аки на озере Макалания
+<br /> 22f: 0 => 8 первый раз пришли к агенству Рина/О`аки на озере Макалания
+
+|- style="vertical-align:top;"
+|VAR
+|0x230
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x231
+|1
+|'''SPReq - Mushroom Rock [76543210]'''<br /> 231[0] вошли на Mushroom Road
+<br /> 231[1] Класко отправлен показывать дорогу
+<br /> 231[2] Класко жалуется, что хочет Чокобо
+<br /> 231[3] Увидели, что толстый и тощий спрыгнули к пещере
+<br /> 231[4] Закончили миссию в Mushroom Rock
+<br /> 231[5] Класко просится на корабль
+<br /> 231[6] Let Clasko join airship
+<br /> 231[7] после интро Youth League HQ
+
+|- style="vertical-align:top;"
+|VAR
+|0x232
+|1
+| 232[0] 0 => 1 - Люсиль не пускает нас в YL HQ
+<br /> 232[0] 0 => 1 - Люсиль не пускает нас в YL HQ
+<br /> 232[1] 5 => 15 закончился монолог деда Maechen
+<br /> 232[2] 1 => 5 - Люсиль рассказывает про воров сфер
+<br /> 232[3] 5 => 15 закончился монолог деда Maechen
+<br /> 232[4] ?
+<br /> 232[5] ?
+<br /> 232[6] 15 => 79 ch2, Яйбал порадовался нашему прибытию и убежал по делам
+<br /> 232[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x233
+|1
+| 233[0] ?
+<br /> 233[0] ?
+<br /> 233[1] 0 => 2 закончилась сценка с расспросами Пейн о Нудже, получили CS7
+<br /> 233[2] 2 => 6 убили Ochu
+<br /> 233[3] 6 => 14 убили второго Ochu 
+<br /> 233[4] ?
+<br /> 233[5] ?
+<br /> 233[6] 14 => 78 ch2, начата миссия по поиску сферы и одежки в Джозе
+<br /> 233[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x234
+|1
+|'''SPReq - Shinra placing comm spheres f1 [---43---]'''<br /> 234[0] ?
+<br /> 234[1] ?
+<br /> 234[2] ?
+<br /> 234[3] `Shinra seen placing a comm sphere at Mushroom Rock Road, but then he moves it`
+<br /> 234[4] закончилась сценка с расспросами Пейн о Нудже, получили CS7
+<br /> 234[5] ?
+<br /> 234[6] ?
+<br /> 234[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x235
+|4
+| 236[0] ?
+<br /> 236[0] ?
+<br /> 236[1] ?
+<br /> 236[2] ?
+<br /> 236[3] ?
+<br /> 236[4] ?
+<br /> 236[5] ?
+<br /> 236[6] 128 => 192 поднялись на лифте из Mushroom rock к YL HQ
+<br /> 236[7] 0 => 128 нашли CS9, уроненную толстым и тощим у пещеры
+
+<br /> 237[0] 0 => 1 ch2, YL HQ, поговорили с Elma и Lucile 
+<br /> 237[1] 1 => 3 ch2, YL HQ, Yaibal не пускает нас в штаб-квартиру
+<br /> 237[2] ?
+<br /> 237[3] ?
+<br /> 237[4] ?
+<br /> 237[5] ?
+<br /> 237[6] ?
+<br /> 237[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x239
+|1
+|'''SPReq - Character intros [--543210]'''<br /> 239[0] Rikku
+<br /> 239[1] Shinra
+<br /> 239[2] Buddy
+<br /> 239[3] Brother
+<br /> 239[4] Paine
+<br /> 239[5] Barkeeper
+<br /> 239[6] ?
+<br /> 239[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x23A
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x23B
+|1
+| 0f: 0 => 1 после сценки `comfort him`
+<br /> 0f: 0 => 1 после сценки `comfort him`
+<br /> 0f: 1 => 9 выплатили долг Оаки
+
+|- style="vertical-align:top;"
+|VAR
+|0x23C
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x23D
+|1
+|'''Celsius [-65----0]'''<br /> 23d[6] 0 => 64 открылась дверь в бар; 11: 64 => 0 - закрылась
+<br /> 23d[0] в начале второй главы 11: 0 => 1 - просмотр сферы с Вегнаганом
+<br /> 23d[5] 11: 1 => 33 попытка выйти с мостика к сфере сохранения, Братец рассказывает про автостопщиков-музыкантов
+
+|- style="vertical-align:top;"
+|VAR
+|0x23E
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x240
+|1
+| 240[5] 0 => 32 ch2, карта, хотспот в гуадосаламе
+<br /> 240[5] 0 => 32 ch2, карта, хотспот в гуадосаламе
+<br /> 240[3] 32 => 40 ch2, карта, хотспот в Calm Lands (Класко)
+<br /> 240[3] 40 => 32 ch2, карта, исчез хотспот в Calm Lands (Класко)
+<br /> 240[0] 32 => 33 ch2, карта, 2 хотсплта: гуадосалам и джозе
+
+|- style="vertical-align:top;"
+|VAR
+|0x241
+|1
+|'''ride lift [0<->1]'''<br /> 241: 15 - флаг езды на лифте Цельсия
+
+|- style="vertical-align:top;"
+|VAR
+|0x242
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x244
+|1
+|'''Celcius`s current Location'''
+|- style="vertical-align:top;"
+|VAR
+|0x245
+|5
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x24A
+|1
+| 24a: 0 => 1 закончена миссия в Люке - летит кораблик
+<br /> 24a: 0 => 1 закончена миссия в Люке - летит кораблик
+<br /> 24a: 1 => 2 закончена миссия в Занарканде - летит кораблик
+<br /> 24a: 2 => 0 закончена миссия в Бесайде 
+<br /> 24a: 0 => 1 ch2, закончена миссия в Бесайде - летит кораблик
+<br /> 24a: 1 => 2 ch2, закончена миссия в Миихен - летит кораблик
+<br /> 24a: 2 => 3 ch2, закончена миссия в Макалании - летит кораблик
+
+|- style="vertical-align:top;"
+|VAR
+|0x24B
+|10
+| 24b: 0 => 2 закончена глава 1
+<br /> 24b: 0 => 2 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0x255
+|1
+|'''CHESTS Mushroom Rock [--543-10]'''<br /> 255[0] 8 => 9 сундук с Restless Sleep GG
+<br /> 255[1] 57 => 59 ch2, Mythril Bangle
+<br /> 255[2] ?
+<br /> 255[3] 0 => 8 сундук с 1000 gil
+<br /> 255[4] 9 => 25 ch2, Gil x1500
+<br /> 255[5] 25 => 57 ch2, Hi-Potion
+<br /> 255[6] ?
+<br /> 255[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x256
+|1
+|'''CHESTS Mushroom Rock [-654321-]'''<br /> 256[0] ? 
+<br /> 256[1] 0 => 2 сундук с Turbo Ether
+<br /> 256[2] 2 => 6 сундук с Phoenix Down
+<br /> 256[3] 6 => 14 сундук с Hi-Potion
+<br /> 256[4] 14 => 30 ch2, Turbo Ether
+<br /> 256[5] 30 => 62 ch2, Phoenix Down
+<br /> 256[6] 62 => 126 ch2, Ether
+<br /> 256[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x257
+|1
+|'''CHESTS Mushroom Rock [----32--]'''<br /> 257[0] ?
+<br /> 257[1] ?
+<br /> 257[2] 0 => 4 сундук с Favorite Outfit
+<br /> 257[3] 4 => 12 ch2, Shining Bracer
+<br /> 257[4] ?
+<br /> 257[5] ?
+<br /> 257[6] ?
+<br /> 257[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x258
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x259
+|1
+|'''CHESTS Macalania Lake [------10]'''<br /> 259[0] 0 => 1 Hi-Potion
+<br /> 259[1] 1 => 3 ch2,  Hi-Potion x2
+<br /> 259[2] ?
+<br /> 259[3] ?
+<br /> 259[4] ?
+<br /> 259[5] ?
+<br /> 259[6] ?
+<br /> 259[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x25A
+|1
+|'''CHESTS Celsius - Engine Room [76543210]'''<br /> 25a[0] 14 => 15 Potion x4
+<br /> 25a[1] 12 => 14 Phoenix Down x4
+<br /> 25a[2] 0 => 4 сундук с Remedy x2
+<br /> 25a[3] 4 => 12 Ether
+<br /> 25a[4] 207 => 223 ch2, Potion x8
+<br /> 25a[5] 223 => 255 ch2, Phoenix Down x5
+<br /> 25a[6] 143 => 207 ch2, Remedy x4
+<br /> 25a[7] 15 => 143 ch2, Ether x2
+
+|- style="vertical-align:top;"
+|VAR
+|0x25B
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x25F
+|1
+|'''SPReq - Yuna Flags 1 [----3210]'''<br /> 25f[0] 4 => 5 - Юна присоединилась к отряду
+<br /> 25f[1] 5 => 7 - Юна танцует
+<br /> 25f[2] 0 => 4 - `talked with Yuna-the-Moogle on dock in the Prologue`
+<br /> 25f[3] 7 => 15 - миссия в люке: Юна выпрыгивает 
+<br /> 25f[4] ?
+<br /> 25f[5] ?
+<br /> 25f[6] ?
+<br /> 25f[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x260
+|1
+|'''TreasureSpheres menu selected sphere'''
+|- style="vertical-align:top;"
+|VAR
+|0x261
+|7
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x268
+|1
+|'''SPReq - Slept in airship cabin by acts [---43210]'''
+|- style="vertical-align:top;"
+|VAR
+|0x269
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x26C
+|1
+| 26c: 0 => 1 первый вход в Занарканд
+<br /> 26c: 0 => 1 первый вход в Занарканд
+<br /> 26c: 1 => 2 диалог с Исаару на входе в Занарканд
+<br /> 26c: 2 => 3 вошли в Dome
+<br /> 26c: 3 => 4 увидели детишек&#124;узнали пароль
+<br /> 26c: 4 => 5 вошли в Dome Interior
+<br /> 26c: 5 => 6 диалог с Пасе
+<br /> 26c: 6 => 7 сценка в Dome - Cloister of Trials
+<br /> 26c: 7 => 8 разговор с Сидом
+<br /> 26c: 8 => 9 разговор с толстяком Dome - Cloister of Trials
+<br /> 26c: 9 => 10 вошли в Dome - The Beyond
+<br /> 26c: 10 => 11 ????: Muahahahaha&#33;
+<br /> 26c: 11 => 12 закончили миссию
+
+|- style="vertical-align:top;"
+|VAR
+|0x26D
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x26E
+|1
+| 26e: 0 => 1 диалог с Исаару на входе в Занарканд
+<br /> 26e: 0 => 1 диалог с Исаару на входе в Занарканд
+
+|- style="vertical-align:top;"
+|VAR
+|0x26F
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x270
+|1
+| 270: 0 => 1 закончился диалог с Пасе
+<br /> 270: 0 => 1 закончился диалог с Пасе
+<br /> 270: 1 => 2 сценка со вторым гуном
+<br /> 270: 2 => 3 сценка с третьм гуном
+
+|- style="vertical-align:top;"
+|VAR
+|0x271
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x272
+|15
+|
+
+<br /> 277: 0 => 1 поговорили с гидом Dome - Chamber of the Fayth
+
+<br /> 27c: 0 => 1 закончили диалог с Исаару в The Beyond
+<br /> 27c: 1 => 0 закончили миссию
+
+|- style="vertical-align:top;"
+|VAR
+|0x281
+|4
+|'''Glossary NAV flags'''
+|- style="vertical-align:top;"
+|VAR
+|0x285
+|1
+|'''CHESTS Zararkand f1 [-------0]'''<br /> 285: 0 => 1 Mega-Phoenix
+
+|- style="vertical-align:top;"
+|VAR
+|0x286
+|1
+|'''CHESTS Zararkand f2 [-------0]'''<br /> 286: 0 => 1 Phoenix Down
+
+|- style="vertical-align:top;"
+|VAR
+|0x287
+|1
+| 287: 0 => 1 вошли в Dome - Corridor
+<br /> 287: 0 => 1 вошли в Dome - Corridor
+
+|- style="vertical-align:top;"
+|VAR
+|0x288
+|9
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x291
+|1
+|'''CHESTS Zararkand f3 [-------0]'''<br /> 291: 0 => 1 Remedy x2
+
+|- style="vertical-align:top;"
+|VAR
+|0x292
+|1
+|'''CHESTS Zararkand f4 [-------0]'''<br /> 292: 0 => 1 Hi-Potion
+
+|- style="vertical-align:top;"
+|VAR
+|0x293
+|1
+|'''CHESTS Zararkand f5 [-------0]'''<br /> 293: 0 => 1 Phoenix Down
+
+|- style="vertical-align:top;"
+|VAR
+|0x294
+|1
+|'''CHESTS Zararkand f6 [-------0]'''<br /> 294: 0 => 1 Remedy
+
+|- style="vertical-align:top;"
+|VAR
+|0x295
+|1
+|'''CHESTS Zararkand f7 [-------0]'''<br /> 295: 0 => 1 Ether
+
+|- style="vertical-align:top;"
+|VAR
+|0x296
+|1
+|'''CHESTS Zararkand f8 [-------0]'''<br /> 296: 0 => 1 Elixir
+
+|- style="vertical-align:top;"
+|VAR
+|0x297
+|21
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x2AC
+|2
+|'''Floating Ruins Mission Timer'''
+|- style="vertical-align:top;"
+|VAR
+|0x2AE
+|13
+|
+
+<br /> 2b4: 0 => 1 вошли на Moonflow
+<br /> 2b4: 1 => 3 разговор с Тобли
+<br /> 2b4: 1 => 5 начали миссию по сопровождению гипелло 
+<br /> 2b4: 5 => 7 довели гипелло без потерь
+<br /> 2b4: 3 => 11 ch2, начали миссию 
+
+<br /> 2b8: 0 => 17 довели гипелло без потерь
+<br /> 2b8: 0 => 20 довели гипелло без потерь без предварительного разговора с Тобли...
+
+|- style="vertical-align:top;"
+|VAR
+|0x2BB
+|1
+|'''SPReq - Guadosalam f1 [---43210]'''<br /> 2bb[0] 0 => 1 intro Гуадосалам
+<br /> 2bb[1] 1 => 3 intro Farplane в Гуадосаламе
+<br /> 2bb[2] 3 => 7 ch2, купили подсказку в Гуадосаламе
+<br /> 2bb[3] 23 => 31 ch2, закончили мини-игру по продаже `секретных данных`
+<br /> 2bb[4] 7 => 23 ch2, сценка с охраной Шато Леблан
+
+|- style="vertical-align:top;"
+|VAR
+|0x2BC
+|5
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x2C1
+|2
+|'''Data Traiding: customers flags'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2C3
+|1
+|'''SPReq - Gagazet Ch.1 f1 [-----21-]'''<br /> 2c3[1] 0 => 2 прилетели в Гагазет&#124;после мультика с речью Юны
+<br /> 2c3[2] 2 => 6 Гагазет&#124;глава 1&#124;закончили диалог с Гариком
+
+|- style="vertical-align:top;"
+|VAR
+|0x2C4
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x2C5
+|1
+|'''SPReq - Floating Ruins Mission f1 [-6543210]'''<br /> 2c5[0] 0 => 1 получили управление
+<br /> 2c5[1] 1 => 3 Let`s find another way
+<br /> 2c5[2] 3 => 7 does this machina still works?
+<br /> 2c5[3] 7 => 15 how about me?
+<br /> 2c5[4] 79 => 95 побили Leblanc и придурков
+<br /> 2c5[5] 95 => 127 началась гонка
+<br /> 2c5[6] 15 => 79 laught while you can
+<br /> 2c5[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x2C6
+|1
+|'''SPReq - Floating Ruins Mission f2 [---43-10]'''<br /> 2c6[0] 0 => 1 you know how i hate the damp&#33;
+<br /> 2c6[1] 1 => 3 побили Орми
+<br /> 2c6[2] ?
+<br /> 2c6[3] 3 => 11 таймер остановился
+<br /> 2c6[4] 11 => 27 it comes
+<br /> 2c6[5] ?
+<br /> 2c6[6] ?
+<br /> 2c6[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x2C7
+|1
+|'''SPReq - Floating Ruins Mission f3 [-----2-0]'''<br /> 2c7: 0 => 1 таймер остановился
+<br /> 2c7: 1 => 5 whould you stop staring
+
+|- style="vertical-align:top;"
+|VAR
+|0x2C8
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x2CA
+|1
+|'''Dialog: Gagazet,ch1 - Garik'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2CB
+|1
+|'''Dialog: Gagazet,ch1 - Garik answer'''<br /> 2cb[1] 0 => 2 - 1-й пункт
+<br /> 2cb[2] 0 => 4 - 2-й пункт
+<br /> 2cb[3] 0 => 8 - 3-й пункт
+|- style="vertical-align:top;"
+|VAR
+|0x2CC
+|1
+|'''Dialog: Gagazet,ch1 - Ronso1'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2CD
+|1
+|'''Dialog: Gagazet,ch1 - Ronso1 answer'''<br /> 2cd[1] 0 => 2 - 1-й пункт
+<br /> 2cd[2] 0 => 4 - 2-й пункт
+<br /> 2cd[3] 0 => 8 - 3-й пункт
+|- style="vertical-align:top;"
+|VAR
+|0x2CE
+|1
+|'''Dialog: Gagazet,ch1 - She-Ronso1'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2CF
+|1
+|'''Dialog: Gagazet,ch1 - She-Ronso1 answer'''<br /> 2cf[1] 0 => 2 - 1-й пункт
+<br /> 2cf[2] 0 => 4 - 2-й пункт
+<br /> 2cf[3] 0 => 8 - 3-й пункт
+|- style="vertical-align:top;"
+|VAR
+|0x2D0
+|1
+|'''Dialog: Gagazet,ch1 - Ronso2'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2D1
+|1
+|'''Dialog: Gagazet,ch1 - Ronso2 answer'''<br /> 2d1[1] 0 => 2 - 1-й пункт
+<br /> 2d1[2] 0 => 4 - 2-й пункт
+<br /> 2d1[3] 0 => 8 - 3-й пункт
+|- style="vertical-align:top;"
+|VAR
+|0x2D2
+|1
+|'''Dialog: Gagazet,ch1 - Ronso3'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2D3
+|1
+|'''Dialog: Gagazet,ch1 - Ronso3 answer'''<br /> 2d3[1] 0 => 2 - 1-й пункт
+<br /> 2d3[2] 0 => 4 - 2-й пункт
+<br /> 2d3[3] 0 => 8 - 3-й пункт
+|- style="vertical-align:top;"
+|VAR
+|0x2D4
+|1
+|'''Dialog: Gagazet,ch1 - Ronso4'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2D5
+|1
+|'''Dialog: Gagazet,ch1 - Ronso4 answer'''<br /> 2d5[1] 0 => 2 - 1-й пункт
+<br /> 2d5[2] 0 => 4 - 2-й пункт
+<br /> 2d5[3] 0 => 8 - 3-й пункт
+|- style="vertical-align:top;"
+|VAR
+|0x2D6
+|1
+|'''Dialog: Gagazet,ch1 - Cave Ronso1'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2D7
+|1
+|'''Dialog: Gagazet,ch1 - Cave Ronso1 answer'''<br /> 2d7[1] 0 => 2 - 1-й пункт
+<br /> 2d7[2] 0 => 4 - 2-й пункт
+<br /> 2d7[3] 0 => 8 - 3-й пункт
+
+|- style="vertical-align:top;"
+|VAR
+|0x2D8
+|14
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x2E6
+|1
+|'''CHESTS Floating Ruins [-6543210]'''<br /> 2e6[0] сундук с Yellow Ring
+<br /> 2e6[1] сундук с Muscle Belt <br /> if time`s up will be EMPTY❗
+<br /> 2e6[2] сундук с Red Ring
+<br /> 2e6[3] сундук с Star Pendant
+<br /> 2e6[4] сундук с Mega-Phoenix
+<br /> 2e6[5] сундук с Elixir
+<br /> 2e6[6] сундук с White Ring
+<br /> 2e6[7] ? 
+
+|- style="vertical-align:top;"
+|VAR
+|0x2E7
+|5
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x2EC
+|4
+|'''OpenAir credits'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x2F0
+|4
+|'''Argent credits'''
+|- style="vertical-align:top;"
+|VAR
+|0x2F4
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x2F8
+|1
+| 2f8: 0 => 2 ch2, Mi`ihen road mission, попросили помощи у женщины у ховера
+<br /> 2f8: 0 => 2 ch2, Mi`ihen road mission, попросили помощи у женщины у ховера
+<br /> 2f8: 2 => 3 ch2, Mi`ihen road mission, прибежал мужик, говорит, что Калли в беде
+<br /> 2f8: 3 => 0 ch2, Mi`ihen road mission, вернули управление
+<br /> 2f8: 0 => 150 ch2, Mi`ihen road mission, вернули управление после сценки с Класко
+<br /> 2f8: 150 => 136 перешли в след.зону
+<br /> 2f8: 136 => 68 перешли в nord end
+<br /> 2f8: 68 => 37 перешли в след.зону - ЯВНО ТАЙМЕР - осталось 37 секунд
+
+|- style="vertical-align:top;"
+|VAR
+|0x2F9
+|1
+|'''SPReq - Djose f1 [76543210]'''<br /> 2f9[0] 0 => 1 первый вход в Джозе
+<br /> 2f9[1] 1 => 3 после интро
+<br /> 2f9[2] 35 => 39 очередь==4, можно войти в регистратуру
+<br /> 2f9[3] 135 => 143 поговорили с регистратором
+<br /> 2f9[4] 47 => 63 охрана храма расступилась
+<br /> 2f9[5] 3 => 35 поговорили с парнем в желтой рубашке слева перед входом в храм
+<br /> 2f9[6] 159 => 223 поговорили с женщиной возле сферы сохранения
+<br /> 2f9[7] 3 => 131 поговорили с толстяком справа от входа в храм
+|- style="vertical-align:top;"
+|VAR
+|0x2FA
+|1
+|'''SPReq - Djose f2 [-----210]'''<br /> 2fa[0] 0 => 1 <br /> поговорили с женщиной в красном жилете справа перед входом в храм
+<br /> 2fa[1] 0 => 2 <br /> Гиппал позвал на мост
+<br /> 2fa[2] 2 => 6 <br /> `we`re sure` на вопрос Гиппала
+<br /> 2fa[3] ?
+<br /> 2fa[4] ?
+<br /> 2fa[5] ?
+<br /> 2fa[6] ?
+<br /> 2fa[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x2FB
+|1
+|'''Djose: Registation Queue'''
+|- style="vertical-align:top;"
+|VAR
+|0x2FC
+|27
+|
+
+<br /> 2ff: 0 => 64 intro Thunder Plains
+<br /> 2ff: 64 => 66 поговорили с первым Аль-Бедом у сферы сохранения
+
+<br /> 300: 0 => 1 ch2, Thunder Plains, разговор с Сидом
+
+|- style="vertical-align:top;"
+|VAR
+|0x317
+|1
+|'''SPReq - Shinra placing comm spheres f2 [----3--0]'''<br /> 317[0] `Shinra spotted installing sphere on Mi`ihen Highroad`
+<br /> 317[1] ?
+<br /> 317[2] ?
+<br /> 317[3] `Shinra seen placing a comm sphere at Calm Land Agency`
+<br /> 317[4] ?
+<br /> 317[5] ?
+<br /> 317[6] ?
+<br /> 317[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x318
+|1
+|'''SPReq - Shinra placing comm spheres f3 [7-5-----]'''<br /> 318[0] ?
+<br /> 318[1] ?
+<br /> 318[2] ?
+<br /> 318[3] ?
+<br /> 318[4] ?
+<br /> 318[5] `Shinra dropped a comm sphere on Mi`ihen Highroad`
+<br /> 318[6] ?
+<br /> 318[7] `Shinra seen placing a comm sphere in chocobo ranch`
+
+|- style="vertical-align:top;"
+|VAR
+|0x319
+|5
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x31E
+|1
+|'''SPReq - Calm Lands f1 [76-43210]'''<br /> 31e[0] 0 => 1 <br /> после интро в Calm Lands
+<br /> 31e[1] 1 => 3 <br /> подписались на PR OpenAir
+<br /> 31e[2] 1 => 5 <br /> подписались на PR Argent
+<br /> 31e[3] 3 => 11 <br /> диалог со сватом
+<br /> 31e[4] 11 => 27 подписались в сваты
+<br /> 31e[5] ?
+<br /> 31e[6] 155 => 219 ch2, Calm Lands, диалог с Класко, где он просит очистить ферму
+<br /> 31e[7] 27 => 155 ch2, Calm Lands, Класко пожаловался на монстров на своем будущем ранчо
+|- style="vertical-align:top;"
+|VAR
+|0x31F
+|1
+|'''SPReq - Calm Lands f2 [-6-4--10]'''<br /> 31f[0] 0 => 1 ch2, Calm Lands, началась миссии по очистке ранчо
+<br /> 31f[1] 17 => 19 ch2, Calm Lands, закончили миссию, разблокировали ловлю чокобо
+<br /> 31f[2] ?
+<br /> 31f[3] ?
+<br /> 31f[4] 1 => 17 ch2, Calm Lands, перебили 5 монстров, сценка с элементалем
+<br /> 31f[5] ?
+<br /> 31f[6] 19 => 83 ch2, Calm Lands, прошли обучение по ловле чокобо
+<br /> 31f[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x320
+|1
+|'''Chocobo Ranch Cleanup: killed monsters count'''
+|- style="vertical-align:top;"
+|VAR
+|0x321
+|16
+|
+
+<br /> 324: 0 => 4 (04) обучение сферы сохранения
+
+<br /> 32c: 0 => 1 <br /> вошли в Килику
+<br /> 32c: 1 => 3 <br /> Килика, баловство перед миссией&#124;Residental Area - перед воротами
+
+<br /> 32d: 0 => 1 <br /> сценка в Килике перед домом Доны
+<br /> 32d: 1 => 2 <br /> охрана открыла ворота в лес
+
+<br /> 32e: 0 => 1 миссия, сценка в толпой в лесу прямо -> hand over the sphere&#33;
+<br /> 32e: 1 => 2 миссия, сценка с тропинкой сверху
+<br /> 32e: 2 => 3 сценка с подглядыванием
+<br /> 32e: 3 => 4 назвали 1-й пароль `craven`
+
+|- style="vertical-align:top;"
+|VAR
+|0x331
+|1
+|'''Bikanel(ch1) Mission progress'''<br /> 331: 0 => 1 нас притащили в лагерь на Биканель
+<br /> 331: 1 => 3 поговорили еще раз с мужиком слева от ховера - Надала приехала
+<br /> 331: 3 => 4 показали письмо Надале
+<br /> 331: 4 => 5 миссия по перым раскопкам завершена
+<br /> 331: 5 => 6 Надала попрощалась
+|- style="vertical-align:top;"
+|VAR
+|0x332
+|1
+|'''Bikanel: Nhadala waiting progress flag 1'''<br /> 332: 0 => 1 подошли в мужику справа от ховера;
+<br /> 332: 1 => 0 Надала приехала
+|- style="vertical-align:top;"
+|VAR
+|0x333
+|1
+|'''Bikanel: Nhadala waiting progress flag 2'''<br /> 333: 0 => 1 пилот отправил нас к Надале;
+<br /> 333: 1 => 0 Надала приехала
+|- style="vertical-align:top;"
+|VAR
+|0x334
+|1
+|'''Bikanel: Nhadala waiting progress flag 3'''<br /> 334: 0 => 1 поговорили с мужиком слева от ховера;
+<br /> 334: 1 => 0 Надала приехала
+
+|- style="vertical-align:top;"
+|VAR
+|0x335
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x336
+|1
+|'''Digging: target item captured'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x337
+|1
+|'''Digging: isOver flag'''
+|- style="vertical-align:top;"
+|VAR
+|0x338
+|1
+|
+|- style="vertical-align:top;"
+|VAR
+|0x339
+|1
+|
+|- style="vertical-align:top;"
+|VAR
+|0x33A
+|1
+|
+|- style="vertical-align:top;"
+|VAR
+|0x33B
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x33C
+|4
+|'''Digging: total count'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x340
+|4
+|'''Digging: successful count'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x344
+|4
+|'''Digging: failed count'''
+|- style="vertical-align:top;"
+|VAR
+|0x348
+|14
+|
+
+<br /> 354: 0 => 1 Dona: Well&#124;look who we have here.
+
+|- style="vertical-align:top;"
+|VAR
+|0x356
+|4
+|'''SBMatch: Entry Coins'''
+|- style="vertical-align:top;"
+|VAR
+|0x35A
+|10
+|
+
+<br /> 361: 0 => 1 Килика ch2, intro сценка
+
+<br /> 362: 0 => 1 назвали 3-й пароль
+<br /> 362: 1 => 2 назвали 4-й пароль
+
+|- style="vertical-align:top;"
+|VAR
+|0x364
+|1
+|'''CHESTS Kilika f1 [------1-]'''<br /> 364[0] ?
+<br /> 364[1] 0 => 2 ch2??? Turbo Ether
+<br /> 364[2] ?
+<br /> 364[3] ?
+<br /> 364[4] ?
+<br /> 364[5] ?
+<br /> 364[6] ?
+<br /> 364[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x365
+|1
+|'''CHESTS Kilika f2 [-6--3--0]'''<br /> 365[0] 0 => 1 сундук с Antidote x2
+<br /> 365[1] ?
+<br /> 365[2] ?
+<br /> 365[3] 1 => 9 сундук с Eye Drops x2
+<br /> 365[4] ?
+<br /> 365[5] ?
+<br /> 365[6] 9 => 73 сундук с Phoenix Down
+<br /> 365[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x366
+|1
+|'''CHESTS Kilika f3 [7--4--1-]'''<br /> 366[0] ?
+<br /> 366[1] 128 => 130 сундук с Star Curtain
+<br /> 366[2] ?
+<br /> 366[3] ?
+<br /> 366[4] 130 => 146 сундук с Holy Water x2
+<br /> 366[5] ?
+<br /> 366[6] ?
+<br /> 366[7] 0 => 128 сундук с Lunar Curtain
+|- style="vertical-align:top;"
+|VAR
+|0x367
+|1
+|'''CHESTS Kilika f4 [--5--2--]'''<br /> 367[0] ?
+<br /> 367[1] ?
+<br /> 367[2] 0 => 4 сундук с Light Curtain
+<br /> 367[3] ?
+<br /> 367[4] ?
+<br /> 367[5] 4 => 36 Megalixir
+<br /> 367[6] ?
+<br /> 367[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x368
+|1
+|'''CHESTS Kilika f5 [-------0]'''<br /> 368[0] 0 => 1 сундук с 1500 gil
+<br /> 368[1] ?
+<br /> 368[2] ?
+<br /> 368[3] ?
+<br /> 368[4] ?
+<br /> 368[5] ?
+<br /> 368[6] ?
+<br /> 368[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x369
+|15
+|
+
+<br /> 36c: 0 => 1 поговорили с Троммелем второй раз
+<br /> 36c: 1 => 2 поговорили с Троммелем третий раз
+<br /> 36c: 2 => 100 поговорили с Троммелем четвертый раз&#124;он отдал сцец.сферу Пэйн
+
+<br /> 370: 0 => 1 ch2, завербовали Pukutak
+<br /> 370: 1 => 2 ch2, завербовали Donga
+
+|- style="vertical-align:top;"
+|VAR
+|0x378
+|1
+|'''Via Infinito Floor'''
+|- style="vertical-align:top;"
+|VAR
+|0x379
+|13
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x386
+|1
+| 386: 0 => 2  Macalania ch2, разговор с гипелло
+<br /> 386: 0 => 2 <br /> Macalania ch2, разговор с гипелло
+<br /> 386: 2 => 6 <br /> Macalania ch2, согласились поискать музыкантов
+
+|- style="vertical-align:top;"
+|VAR
+|0x387
+|1
+|'''Macalania Woods f1 [--54-210]'''<br /> 387[0] 0 => 1 ch2, нашли ближайшего музыканта
+<br /> 387[1] 1 => 3 ch2, нашли еще одного музыканта тут-же
+<br /> 387[2] 19 => 23 еще один `левый` музыкант
+<br /> 387[3] ?
+<br /> 387[4] 3 => 19 ch2, нашли Pukutak
+<br /> 387[5] 23 => 55 ch2, нашли Donga
+<br /> 387[6] ?
+<br /> 387[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x388
+|1
+|'''SPReq - O`aka f1 [7-5-3210]'''<br /> 388[0] Начата миссия по поимке О`аки
+<br /> 388[1] Нашли за деревом в Macalania Woods - North
+<br /> 388[2] Нашли в Macalania Woods - Central
+<br /> 388[3] Нашли в Macalania Woods - South
+<br /> 388[4] ?
+<br /> 388[5] Поймали в Macalania Woods - Campsite
+<br /> 388[6] ?
+<br /> 388[7] `Allowed O`aka to lay low on your ship`
+|- style="vertical-align:top;"
+|VAR
+|0x389
+|1
+|'''SPReq - Macalania f1 [----3210]'''<br /> 389[0] 0 => 1 intro Macalania
+<br /> 389[1] 1 => 3 Bayra жалуется
+<br /> 389[2] 3 => 7 Pukutak жалуется
+<br /> 389[3] 7 => 15 Donga жалуется
+|- style="vertical-align:top;"
+|VAR
+|0x38A
+|1
+|'''SPReq - Macalania f2 [----32--]'''<br /> 38a: 0 => 4 поговорили с Троммелем первый раз
+<br /> 38a: 4 => 12 Троммель устал, Троммель уходит-))
+|- style="vertical-align:top;"
+|VAR
+|0x38B
+|1
+|'''SPReq - Bevelle f1 [---43--0]'''<br /> 38b[0] 0 => 1 получили управление после интро Бевеля
+<br /> 38b[3] 1 => 9 intro Bevelle - Central
+<br /> 38b[4] 9 => 25 Баралай ушел
+
+|- style="vertical-align:top;"
+|VAR
+|0x38C
+|5
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x391
+|1
+|'''SPReq - Luca Mission [-65-321-]'''<br /> 391[1] 0 => 2 начало миссии в Люке
+<br /> 391[2] 2 => 6 получили управление
+<br /> 391[3] 6 => 14 получили управление на площади - ща будем шарики раздавать
+<br /> 391[5] 14 => 46 получили шарики
+<br /> 391[6] 46 => 110 it`s starting&#33;
+
+|- style="vertical-align:top;"
+|VAR
+|0x392
+|13
+| 392: 0 => 128 ch2, закончились сценки&#124;вернули управление
+<br /> 392: 0 => 128 ch2, закончились сценки&#124;вернули управление
+
+<br /> 399: 0 => 32 ch2, Luca - Shelinda подарила Covetous GG после интервью
+
+<br /> 39a: 0 => 64 Баралай подарил Circlet
+
+|- style="vertical-align:top;"
+|VAR
+|0x39F
+|1
+|'''CHESTS Macalania f1 [--54--10]'''<br /> 39f[0] 16 => 17 Turbo Ether
+<br /> 39f[1] 17 => 19 ch2, Silver Bracer
+<br /> 39f[4] 0 => 16 сундук с White Ring
+<br /> 39f[5] 19 => 51 ch2, Icy Gleam
+
+|- style="vertical-align:top;"
+|VAR
+|0x3A0
+|12
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3AC
+|2
+|'''Dog Hunt: Timer (in frames)'''
+|- style="vertical-align:top;"
+|VAR
+|0x3AE
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3B0
+|2
+|'''Dog Hunt: Score'''<br />MAX = 9999
+|- style="vertical-align:top;"
+|VAR
+|0x3B2
+|2
+|'''BesaidCavePuzzle1Code'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x3B4
+|2
+|'''BesaidCavePuzzle2Code'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x3B6
+|2
+|'''Dog Hunt: Yuna`s HP'''<br />MAX = 9999
+|- style="vertical-align:top;"
+|VAR
+|0x3B8
+|2
+|'''Dog Hunt: Ammo'''<br />MAX = 9999
+|- style="vertical-align:top;"
+|VAR
+|0x3BA
+|1
+|'''CHESTS Besaid f1 [7-5-3-10]'''<br /> 3ba[0] 0 => 1 Potion x2
+<br /> 3ba[1] 33 => 35 ch2, Potion x3
+<br /> 3ba[2] ?
+<br /> 3ba[3] 129 => 137 сундук с Mega-Potion
+<br /> 3ba[4] ?
+<br /> 3ba[5] 1 => 33 ch2, Ether x2
+<br /> 3ba[6] ?
+<br /> 3ba[7] 1 => 129 сундук с Ether x4
+|- style="vertical-align:top;"
+|VAR
+|0x3BB
+|1
+|'''CHESTS Besaid f2 [-------0]'''<br /> 3bb[0] 0 => 1 сундук с Raging Giang GG
+<br /> 3bb[1] ?
+<br /> 3bb[2] ?
+<br /> 3bb[3] ?
+<br /> 3bb[4] ?
+<br /> 3bb[5] ?
+<br /> 3bb[6] ?
+<br /> 3bb[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x3BC
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3BD
+|1
+|'''CHESTS Besaid f3 [----32--]'''<br /> 3bd[0] ?
+<br /> 3bd[1] ?
+<br /> 3bd[2] 0 => 4 Chocobo Wing x2
+<br /> 3bd[3] 4 => 12 ch2, Wall Ring - под водопадом
+<br /> 3bd[4] ?
+<br /> 3bd[5] ?
+<br /> 3bd[6] ?
+<br /> 3bd[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x3BE
+|1
+|'''SPReq - Besaid f1 [-654-210]'''<br /> 3be[0] флаг, что у нас есть сфера поиска
+<br /> 3be[1] парень-ткач в бандане
+<br /> 3be[2] бегающий мальчишка в Great Hall 
+<br /> 3be[3] ?
+<br /> 3be[4] началась мини-игра по отстрелу собак; в 0 когда игра закончилась
+<br /> 3be[5] открыли дверь в пещеру
+<br /> 3be[6] кто-то из Auroch, или флаг сценки во 2-й главе, где они жалуются на Беклема...
+<br /> 3be[7] ?
+
+|- style="vertical-align:top;"
+|VAR
+|0x3BF
+|1
+| 3bf: 0 => 128 ch2, продавщица говорит, что нашла и продала ключ бисайда
+<br /> 3bf: 0 => 128 ch2, продавщица говорит, что нашла и продала ключ бисайда
+
+|- style="vertical-align:top;"
+|VAR
+|0x3C0
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3C1
+|1
+|'''SPReq - Besaid f2 [-?5?3210]'''<br /> 3c1[0] 60 => 61 раскопали сферу в деревне
+<br /> 3c1[1] 61 => 63 раскопали сферу перед деревней
+<br /> 3c1[2] 48 => 52 раскопали сферу на водопадах
+<br /> 3c1[3] 52 => 60 раскопали сферу в лагуне
+<br /> 3c1[4] 32 => 48 достали сферу поиска из сундука в храме Бисайда
+<br /> 3c1[4] 0 => 16 сундук закрыт
+<br /> 3c1[5] 16 => 48 зашли в магазин
+<br /> 3c1[6] 48 => 112 => 48 сценка с Лулу на уступе над деревней <=> вернулись в деревню <br /> Лулу в зоне видимости 
+<br /> 3c1[6] 48 => 112 ch2, разговор с Ваккой после просмотра сферы
+<br /> 3c1[6] 48 => 112 ch2, разговор с Aurochs перед сферой сохранения во 2-й главе
+<br /> 3c1[6] 112 => 48 ch2, закончена миссия 
+|- style="vertical-align:top;"
+|VAR
+|0x3C2
+|1
+|'''SPReq - Besaid f3 [--5----0]'''<br /> 3c2[0] 104 => 105 <br /> открыли замок в пещере
+<br /> 3c2[5] 0 => 32 <br /> Brother: Any trouble?
+|- style="vertical-align:top;"
+|VAR
+|0x3C3
+|1
+|'''NPC - Besaid f1 [------10]'''<br />флаги НПС в зоне видимости<br /> 3c3[0] 0 => 1 <br /> 1 = пацан в шапочке в Great Hall; 0 - в магазине; 1 = в деревне
+<br /> 3c3[1] 1 => 3
+|- style="vertical-align:top;"
+|VAR
+|0x3C4
+|1
+|'''Missions - Besaid progress'''<br /> 3c4: 0 => 1 intro Бисайда
+<br /> 3c4: 1 => 2 Lulu: welcome back
+<br /> 3c4: 2 => 3 сценка с Лулу на уступе над деревней
+<br /> 3c4: 3 => 4 вернулись в деревню
+<br /> 3c4: 4 => 5 Лулу зашла в палатку
+<br /> 3c4: 5 => 8 проснулись
+<br /> 3c4: 8 => 9 разговор с Лулу поутру
+<br /> 3c4: 9 => 10 начата миссия
+<br /> 3c4: 10 => 20 диалог с Ваккой
+<br /> 3c4: 20 => 21 Brother: This is Brother. You alright&#124;Yuna?
+<br /> 3c4: 21 => 22 взяли сферу
+<br /> 3c4: 22 => 23 второй диалог с Ваккой
+<br /> 3c4: 23 => 24 просмотр сферы Бесайд
+<br /> 3c4: 24 => 25 закончена миссия
+
+|- style="vertical-align:top;"
+|VAR
+|0x3C5
+|1
+| 3c5: 0 => 1 ch2, начата миссия на Бисайде
+<br /> 3c5: 0 => 1 ch2, начата миссия на Бисайде
+<br /> 3c5: 1 => 3 ch2, закончена миссия на Бисайде
+
+|- style="vertical-align:top;"
+|VAR
+|0x3C6
+|16
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3D6
+|1
+|'''Besaid Cave1 Puzzle Flags'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x3D7
+|1
+|'''Dog Hunt: Dual Shot Ammo'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x3D8
+|1
+|'''Dog Hunt: Volley Ammo'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x3D9
+|1
+|'''Dog Hunt: Death Ammo'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x3DA
+|1
+|'''Dog Hunt: selected ammo'''
+|- style="vertical-align:top;"
+|VAR
+|0x3DB
+|1
+|0 => 1 ch2, началась миссия/мини-игра на Бисайде
+|- style="vertical-align:top;"
+|VAR
+|0x3DC
+|1
+|0 => 1 ch2, началась миссия/мини-игра на Бисайде
+|- style="vertical-align:top;"
+|VAR
+|0x3DD
+|1
+|0 => 1 ch2, началась миссия/мини-игра на Бисайде
+|- style="vertical-align:top;"
+|VAR
+|0x3DE
+|1
+|0 => 1 ch2, началась миссия/мини-игра на Бисайде или подняли Yuna HP до 9999
+|- style="vertical-align:top;"
+|VAR
+|0x3DF
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3E3
+|1
+|'''Dog Hunt: the Defender is alive'''
+|- style="vertical-align:top;"
+|VAR
+|0x3E4
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3E8
+|1
+|'''Dog Hunt: Total Killed'''
+|- style="vertical-align:top;"
+|VAR
+|0x3E9
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3EC
+|1
+|3ec: 0 => 1 TicketSell: Pitched
+|- style="vertical-align:top;"
+|VAR
+|0x3ED
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3F0
+|1
+|3f0: 0 => 1 TicketSell: Sold
+|- style="vertical-align:top;"
+|VAR
+|0x3F1
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3F4
+|2
+|3f4 TicketSell: Profit
+|- style="vertical-align:top;"
+|VAR
+|0x3F6
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x3F8
+|4
+|'''UNK__ROOM__Gagazet1'''<br />ЯВНО МИНИМУМ 2 БАЙТА<br /> 3f8: 215 => 120 - меняются при переходах внутри пещеры во floating ruins
+<br /> 3f8: 0 => 79 вошли в проход в миссии гагазет
+<br /> 3f8: 79 => 65 перешли в след.комнату
+<br /> 3f8: 65 => 45 вышли из прохода
+
+<br /> 3f9: 0 => 1 вошли в проход в миссии гагазет
+
+|- style="vertical-align:top;"
+|VAR
+|0x3FC
+|4
+|'''UNK__ROOM__Gagazet2'''<br /> 3fc: 4 => 26 - меняются при переходах внутри пещеры во floating ruins
+<br /> 3fc: 0 => 68 вошли в проход в миссии гагазет
+<br /> 3fc: 68 => 3 перешли в след.комнату
+<br /> 3fc: 3 => 13 вышли из прохода
+
+|- style="vertical-align:top;"
+|VAR
+|0x400
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x404
+|4
+|'''Data Traiding: final price'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x408
+|4
+|'''Data Traiding: data price'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x40C
+|1
+|'''Data Traiding: customer idx'''
+|- style="vertical-align:top;"
+|VAR
+|0x40D
+|6
+| 40d: 0 => 1 Tobli рад, что мы продали все 10 билетов
+<br /> 40d: 0 => 1 Tobli рад, что мы продали все 10 билетов
+
+|- style="vertical-align:top;"
+|VAR
+|0x413
+|1
+|'''Data Traiding: wrong try count'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x414
+|1
+|'''Data Traiding: second hint used flag'''
+|- style="vertical-align:top;"
+|VAR
+|0x415
+|1
+|'''null'''<br />??? &#124;Data Traiding: progress flags [------10]&#124;EBytesBlockType.BAD<br /> 415: 0 => 2 ch2, Гуадосалам, проиграли в мини-игру ❗ НЕ НАШЛИ ❗ покупателя
+<br /> 415: 2 => 3 ch2, Гуадосалам, мини-игра завершена
+
+|- style="vertical-align:top;"
+|VAR
+|0x416
+|14
+|'''Ticket Sell: customers flags'''<br /> 416: 0 => 1 1000
+<br /> 417: 0 => 1 1500
+<br /> 418: 0 => 1 200
+<br /> 419: 0 => 1 1500
+<br /> 41a: 0 => 1 1000
+<br /> 41b: 0 => 1 1500
+<br /> 41c: 0 => 1 2000
+<br /> 41d: 0 => 1 1500
+<br /> 41e: 0 => 1 2000
+<br /> 41f: 0 => 1 2000
+<br /> 420: 0 => 1 500
+<br /> 421: 0 => 1 2000
+<br /> 422: 0 => 1 1500
+<br /> 423: 0 => 1 2000
+
+|- style="vertical-align:top;"
+|VAR
+|0x424
+|1
+| 424: 0 => 1 ch2, начали миссию по продаже билетов на Moonflow
+<br /> 424: 0 => 1 ch2, начали миссию по продаже билетов на Moonflow
+<br /> 424: 1 => 0 ch2, прервали/закончили миссию по продаже билетов на Moonflow
+
+|- style="vertical-align:top;"
+|VAR
+|0x425
+|19
+|
+
+<br /> 42d: 0 => 2 вошли на Миихен-Роуд
+<br /> 42d: 2 => 6 ch2, в агенстве увидели девчонку
+<br /> 42d: 6 => 14 ch2, Mi`ihen road mission, девченка ушла на уступ
+<br /> 42d: 14 => 222 ch2, Mi`ihen road mission, начали миссию по поимке чокобо
+<br /> 42d: 222 => 158 ch2, Mi`ihen road mission, отказались продолжать ловить чокобо
+<br /> 42d: 222 => 190 ch2, Mi`ihen road mission, прибежал мужик сообщить, что Калли в беде, вернули управление
+
+<br /> 42e: 0 => 4 ch2, Mi`ihen road mission, прибежал мужик сообщить, что Калли в беде
+<br /> 42e: 0 => 2 ch2, Mi`ihen road mission, попросили помощи у женщины у ховера
+<br /> 42e: 2 => 11 ch2, Mi`ihen road mission, прибежал мужик сообщить, что Калли в беде, вернули управление
+<br /> 42e: 11 => 59 ch2, Mi`ihen road mission, вернули управление после сценки с Класко
+<br /> 42e: 59 => 187 ch2, Mi`ihen road mission, успели добежать до Eater`а
+<br /> 42e: 187 => 147 ch2, Mi`ihen road mission закончена
+
+<br /> 42f: 0 => 4 ch2, Mi`ihen road mission, перешли в North End
+<br /> 42f: 4 => 5 ch2, Mi`ihen road mission, побили Eater`а
+<br /> 42f: 5 => 6 ch2, Mi`ihen road mission закончена
+<br /> 42f: 6 => 14 ch2, после миссии, спугнули гунов в North End
+<br /> 42f: 14 => 30 ch2, Mi`ihen road, взяли Класко, Калли и чокобо на корабль
+
+<br /> 430: 0 => 2 ch2, Mi`ihen road mission, прибежал мужик сообщить, что Калли в беде, вернули управление
+<br /> 430: 2 => 4 ch2, Mi`ihen road mission, сразу после предыдущего прошло сохранение
+
+<br /> 437: 0 => 1 ch2, Mi`ihen road mission, количество провальных попыток поймать чокобо в пределах миссии <br /> сбрасывается в 0 при начале миссии заново <br /> при 10 начинается следующий этап с Калли
+
+|- style="vertical-align:top;"
+|VAR
+|0x438
+|1
+|'''SPReq - Mi`ihen Road Mission f1 [7-5--210]'''<br /> 438[0] 128 => 129 Рикку свалилась на робота
+<br /> 438[1] 133 => 135 ch2, Mi`ihen road mission закончена
+<br /> 438[2] 129 => 133 ch2, Mi`ihen road mission, успели добежать до Eater`а
+<br /> 438[3] ?
+<br /> 438[4] ?
+<br /> 438[5] `Destroyed a machina on the ledge off the road`
+<br /> 438[6] ?
+<br /> 438[7] увидели мини-eater на нижней дороге Mi`ihen
+|- style="vertical-align:top;"
+|VAR
+|0x439
+|1
+|'''SPReq - Mi`ihen Road f2 [-----2-0]'''<br /> 439[0] поговорили с тренером макин в Highroad - Central
+<br /> 439[2] `Machina destroying mission complete`
+
+|- style="vertical-align:top;"
+|VAR
+|0x43A
+|27
+|
+
+<br /> 446: 0 => 1 Mi`ihen Road, миссия, сундук с Chocobo Feather x2
+<br /> 446: 1 => 3 Mi`ihen Road, миссия, сундук Chocobo Feather x3?
+
+|- style="vertical-align:top;"
+|VAR
+|0x455
+|1
+|'''CHESTS Mi`ihen Highroad f1 [--54--10]'''<br /> 455[0] 0 => 1 сундук с Phoenix Down x2
+<br /> 455[1] 17 => 19 ch2, Phoenix Down x2
+<br /> 455[2] ?
+<br /> 455[3] ?
+<br /> 455[4] 1 => 17 сундук с 500 gil
+<br /> 455[5] 19 => 51 ch2, Gil x1000
+<br /> 455[6] ?
+<br /> 455[7] ?
+|- style="vertical-align:top;"
+|VAR
+|0x456
+|1
+|'''CHESTS Mi`ihen Highroad f2 [--54---0]'''<br /> 456[0] 0 => 1 сундук с Circlet
+<br /> 456[4] 1 => 17 сундук с Antidote x2
+<br /> 456[5] 17 => 49 Antidote x3
+|- style="vertical-align:top;"
+|VAR
+|0x457
+|1
+|'''CHESTS Mi`ihen Highroad f3 [---4---0]'''<br /> 457[0] 0 => 1 сундук с Holy Water x2
+<br /> 457[4] 1 => 17 сундук с Iron Bangle
+|- style="vertical-align:top;"
+|VAR
+|0x458
+|1
+|'''CHESTS Mi`iher Highroad f4 [--54---0]'''<br /> 458[0] 0 => 1 сундук с Potion x2
+<br /> 458[4] 1 => 17 сундук с Eye Drops x2
+<br /> 458[5] 17 => 49 Eye Drops x3
+|- style="vertical-align:top;"
+|VAR
+|0x459
+|1
+|'''CHESTS Mi`iher Highroad f5 [---4---0]'''<br /> 459[0] 0 => 1 сундук с Potion
+<br /> 459[4] 1 => 17 сундук с Echo Screen x2
+|- style="vertical-align:top;"
+|VAR
+|0x45A
+|1
+|'''CHESTS Mi`ihen Highroad f6 [--54---0]'''<br /> 45a[0] 16 => 17 сундук с Soft x2
+<br /> 45a[4] 0 => 16 сундук с Phoenix Down x2
+<br /> 45a[5] 17 => 49 Phoenix Down x3
+|- style="vertical-align:top;"
+|VAR
+|0x45B
+|1
+|'''CHESTS Mi`iher Highroad f7 [--54--10]'''<br /> 45b[0] 16 => 17 сундук с Mana Spring
+<br /> 45b[1] 49 => 51 Ether
+<br /> 45b[4] 0 => 16 сундук с Budget Grenate x2
+<br /> 45b[5] 17 => 49 Grenate x2
+|- style="vertical-align:top;"
+|VAR
+|0x45C
+|1
+|'''CHESTS Djose Temple f1 [---4----]'''<br /> 45c[0] 16 => 17 сундук с Potion x2 
+<br /> 45c[4] 0 => 16 сундук с Phoenix Down 
+|- style="vertical-align:top;"
+|VAR
+|0x45D
+|1
+|'''CHESTS Djose Temple f2 [-------0]'''<br /> 45d[0] 0 => 1 сундук с Echo Screen <br /> Djose, Temple - left room
+|- style="vertical-align:top;"
+|VAR
+|0x45E
+|1
+|'''CHESTS Thunder Plains f1 [7---32--]'''<br /> 45e[2] 0 => 4 сундук с Echo Screen 
+<br /> 45e[3] ch2, 132 => 140 Echo Screen x4
+<br /> 45e[7] 4 => 132 Potion x2
+|- style="vertical-align:top;"
+|VAR
+|0x45F
+|1
+|'''CHESTS Thunder Plains f2 [--54---0]'''<br /> 45f[0] ch2, 48 => 49 Potion x3
+<br /> 45f[4] 0 => 16 Black Chocker
+<br /> 45f[5] ch2, 16 => 48 Pearl Necklace
+|- style="vertical-align:top;"
+|VAR
+|0x460
+|1
+|'''CHESTS Thunder Plains f3 [76---21-]'''<br /> 460[1] 0 => 2 Phoenix Down
+<br /> 460[2] ch2, 194 => 198 Phoenix Down x2
+<br /> 460[6] 2 => 66 Grenade x2
+<br /> 460[7] ch2, 66 => 194 Silent Grenade x2
+|- style="vertical-align:top;"
+|VAR
+|0x461
+|1
+|'''CHESTS Thunder Plains f4 [---43---]'''<br /> 461[3] 0 => 8 Ether
+<br /> 461[4] 8 => 24 ch2, Ether x2
+|- style="vertical-align:top;"
+|VAR
+|0x462
+|1
+|'''CHESTS Calm Lands f1 [-65-----]'''<br /> 462[5] 0 => 32 сундук с Ether
+<br /> 462[6] 32 => 96 ch2, Ether x2
+|- style="vertical-align:top;"
+|VAR
+|0x463
+|1
+|'''CHESTS Calm Lands f2 [-65--21-]'''<br /> 463[5] 0 => 32 сундук с Chocobo feather x2 
+<br /> 463[1] 0 => 2 сундук с Phoenix Down
+<br /> 463[2] 0 => 4 ch2, Phoenix Down
+<br /> 463[6] 4 => 68 ch2, Chocobo Wing x2 
+|- style="vertical-align:top;"
+|VAR
+|0x464
+|1
+|'''CHESTS Calm Lands f3 [-65--21-]'''<br /> 464[1] 0 => 2 Potion x2
+<br /> 464[2] 34 => 38 ch2, Phoenix Down x2
+<br /> 464[5] 2 => 34 Phoenix Down
+<br /> 464[6] 38 => 102 ch2, Phoenix Down
+
+|- style="vertical-align:top;"
+|VAR
+|0x465
+|8
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x46D
+|1
+|'''Digging: RANK UP get in this chapter'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x46E
+|1
+|'''Digging: Rank'''
+|- style="vertical-align:top;"
+|VAR
+|0x46F
+|5
+|
+
+<br /> 470: 0 => 32 Килика женщина в синем что-то нашла
+
+|- style="vertical-align:top;"
+|VAR
+|0x474
+|1
+|'''SBMatch: EntryCoins Indexes'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x475
+|1
+|'''SBMatch: EntryCoins Indexes'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x476
+|1
+|'''SBMatch: EntryCoins Indexes'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x477
+|1
+|'''SBMatch: EntryCoins Indexes'''
+|- style="vertical-align:top;"
+|VAR
+|0x478
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x479
+|1
+|'''SPReq - SB f1 [-----2-0]'''<br /> 479[0] 0 => 1 <br /> повторное посещение Люки - вошли в раздевалки с Рином
+<br /> 479[1] 1 => 3 <br /> поговорили с птенцом в раздевалках с Рином
+<br /> 479[2] 1 => 5 <br /> получили монетки от птенца для обучения SB
+
+|- style="vertical-align:top;"
+|VAR
+|0x47A
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x47E
+|1
+|'''SPReq - SB f2 [-----2--]'''<br /> 47e[2] 0 => 4 <br /> после первой практики SB <br /> мигает туда-сюда - в матче == 0, вне матча 4
+
+|- style="vertical-align:top;"
+|VAR
+|0x47F
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x481
+|1
+|'''SBMatch: Opponent idx'''<br /> 481: 0 => 25 <br /> обучение SB - открыта доска
+<br /> 481: 25 => 23 <br /> практика в SB
+<br /> 481: 23 => 0 => 23 => 0 ... <br /> после первой практики SB
+<br /> 481: 10 => 11 => 0 ch5 1st матч с чуваком в очках (15/60/20)
+
+|- style="vertical-align:top;"
+|VAR
+|0x482
+|7
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x489
+|1
+|'''SPReq - Kilika f1 [-65-3---]'''<br /> 489[3] `Barthello: Dona&#33;`
+<br /> 489[5] `Saw HQ form Kilika man`s camera, Ch.1`
+<br /> 489[6] `Saw HQ form Kilika man`s camera, Ch.3`
+
+|- style="vertical-align:top;"
+|VAR
+|0x48A
+|3
+|
+
+<br /> 48c: 0 => 2 подошли в мужику справа от ховера&#124;Биканель
+
+|- style="vertical-align:top;"
+|ARRAY10
+|0x48D
+|1
+|'''Tournaments winning count'''
+|- style="vertical-align:top;"
+|VAR
+|0x497
+|48
+|
+
+<br /> 4c2: 0 => 1 вошли в Calm Lands
+
+|- style="vertical-align:top;"
+|ARRAY5
+|0x4C7
+|1
+|'''Chocobo Ranch: successful runs'''
+|- style="vertical-align:top;"
+|VAR
+|0x4CC
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x4CF
+|1
+|'''Sphere Theatre: play flag 1 (0<->1)'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x4D0
+|1
+|'''Sphere Theatre: play flag 2 (0<->1)'''
+|- style="vertical-align:top;"
+|VAR
+|0x4D1
+|31
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x4F0
+|1
+|'''SPReq - Shinra present CC [----3---]'''<br /> 0 => 8 - Shinra: I`ve complete my latest invention
+
+|- style="vertical-align:top;"
+|VAR
+|0x4F1
+|1
+|'''CC menu: sub-menu idx'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x4F2
+|1
+|'''CC menu: cursor'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x4F3
+|1
+|'''Trap Creature: last region'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x4F4
+|1
+|'''setted traps count'''
+|- style="vertical-align:top;"
+|VAR
+|0x4F5
+|55
+|'''UNK__0x4F5'''<br />SPReq 0x2C9 - 0x2FF - UNKNOWN (54 bytes) - 00 ..
+|- style="vertical-align:top;"
+|ARRAY15
+|0x52C
+|[[CREATUREID4.map]]
+|'''trapped creatures'''
+|- style="vertical-align:top;"
+|VAR
+|0x568
+|4
+|'''Battle Simulator: flags'''<br />UNKNOWN
+|- style="vertical-align:top;"
+|VAR
+|0x56C
+|16
+|'''Battle Simulator: Teams flags'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x57C
+|3
+|'''Battle Simulator: flags'''<br />UNKNOWN
+|- style="vertical-align:top;"
+|VAR
+|0x57F
+|1
+|'''Tournaments: intro setting'''
+|- style="vertical-align:top;"
+|VAR
+|0x580
+|4
+| 580: 1 => 3 выиграли Farplane Cup
+<br /> 580: 1 => 3 выиграли Farplane Cup
+
+|- style="vertical-align:top;"
+|VAR
+|0x584
+|2
+|&#124;null&#124;Battle Simulator: OUR TEAM 1st MEMBER`s creatureId
+|- style="vertical-align:top;"
+|VAR
+|0x586
+|4
+| 586: 0 => 1 выиграли Farplane Cup
+<br /> 586: 0 => 1 выиграли Farplane Cup
+
+|- style="vertical-align:top;"
+|VAR
+|0x58A
+|1
+|'''Battle Simulator: show team flag'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x58B
+|1
+|'''Battle Simulator: change page flag2'''<br /> меняется при смене страниц bsim на 1 и сразу 0 
+<br /> ПОХОЖЕ, ТОЛЬКО КОГДА НА СТРАНИЦЕ ЕСТЬ НОВЫЕ КОММАНДЫ <br /> НЕ ТОЛЬКО❗
+|- style="vertical-align:top;"
+|VAR
+|0x58C
+|1
+|'''Battle Simulator: change page flag'''
+|- style="vertical-align:top;"
+|VAR
+|0x58D
+|1695
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC2C
+|2
+|'''Hidden Story Progress'''
+|- style="vertical-align:top;"
+|VAR
+|0xC2E
+|5
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC33
+|1
+|'''Missions - Besaid f1 [----3210]'''<br /> c33[0] 0 => 1 начата миссия на Бисайде
+<br /> c33[1] 1 => 2 закончена миссия -1+2
+<br /> c33[2] 2 => 6 ch2, начата миссия на Бисайде
+<br /> c33[3] 6 => 10 ch2, закончена миссия на Бисайде &#33;{-4+8}
+|- style="vertical-align:top;"
+|VAR
+|0xC34
+|1
+|'''Missions - Besaid f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC35
+|1
+|'''Missions - Kilika f1 [------1-]'''<br /> c35[1] 0 => 2 закончена миссия в Килике
+|- style="vertical-align:top;"
+|VAR
+|0xC36
+|1
+|'''Missions - Kilika f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC37
+|1
+|'''Missions - Luca f1 [7-------]'''<br /> c37[7] 0 => 128 <br /> закончена миссия в Люке
+|- style="vertical-align:top;"
+|VAR
+|0xC38
+|1
+|'''Missions - Luca f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC39
+|1
+|'''Missions - Mi`ihen Road f1 [------10]'''<br /> c39[0] 0 => 1 <br /> начата миссия по поимке чокобо
+<br /> c39[0] 1 => 0 <br /> НЕ начата миссия по поимке чокобо
+<br /> c39[1] 1 => 2 <br /> миссия закончена &#33;{-1+2}
+|- style="vertical-align:top;"
+|VAR
+|0xC3A
+|1
+|'''Missions - Mi`ihen Road f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC3B
+|1
+|'''Missions - Mushroom Rock f1 [-----21-]'''<br /> c3b[1] 0 => 2 Закончили миссию в Mushroom Rock
+<br /> c3b[2] 2 => 6 ch2, начата миссия по поиску сферы и одежки в Джозе
+|- style="vertical-align:top;"
+|VAR
+|0xC3C
+|1
+|'''Missions - Mushroom Rock f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC3D
+|1
+|'''Missions - Djose Temple f1 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC3E
+|1
+|'''Missions - Djose Temple f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC3F
+|1
+|'''Missions - Moonflow f1 [----3210]'''<br /> c3f[0] 0 => 1 разговор в гипелло в moonflow south road
+<br /> c3f[1] 1 => 3 довели гипелло без потерь
+<br /> c3f[2] 3 => 7 ch2, начали миссию по продаже билетов на Moonflow
+<br /> c3f[3] 7 => 15 закончили миссию по продаже билетов на Moonflow
+|- style="vertical-align:top;"
+|VAR
+|0xC40
+|1
+|'''Missions - Moonflow f2 [-------0]'''<br /> c40: 0 => 1 вошли на Moonflow
+|- style="vertical-align:top;"
+|VAR
+|0xC41
+|1
+|'''Missions - Guadosalam f1 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC42
+|1
+|'''Missions - Guadosalam f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC43
+|1
+|'''Missions - Thunder Plains f1 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC44
+|1
+|'''Missions - Thunder Plains f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC45
+|1
+|'''Missions - Macalania Woods f1 [-----210]'''<br /> c45[0] 0 => 1 О`ака выбежал из-за спины на озере Макалания
+<br /> c45[1] 1 => 3 взяли О`аку на корабль 
+<br /> c45[2] 3 => 7 ch2, начата миссия по поиску музыкантов
+<br /> c45[3] 7 => 11 ch2, закончили миссию по поиску музыкантов &#33;{-4+8}
+|- style="vertical-align:top;"
+|VAR
+|0xC46
+|1
+|'''Missions - Macalania Woods f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC47
+|1
+|'''Missions - Bikanel Desert f1 [------10]'''<br /> c47: 0 => 1 <br /> хотим копать&#33;
+<br /> c47: 1 => 2 <br /> миссия по перым раскопкам завершена <br /> скорее всего &#33;{-1+2}
+|- style="vertical-align:top;"
+|VAR
+|0xC48
+|1
+|'''Missions - Bikanel Desert f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC49
+|1
+|'''Missions - Bevelle f1 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC4A
+|1
+|'''Missions - Bevelle f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC4B
+|1
+|'''Missions - Calm Lands f1 [-----2--]'''<br /> c4b[2] 0 => 4 ch2, Calm Lands, началась миссии по очистке ранчо
+<br /> c4b[3] 4 => 12 ch2, Calm Lands, закончили миссию, разблокировали ловлю чокобо
+|- style="vertical-align:top;"
+|VAR
+|0xC4C
+|1
+|'''Missions - Calm Lands f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC4D
+|1
+|'''Missions - Mt. Gagazet f1 [------10]'''<br /> c4d[0] 0 => 1 - подлетаем к миссии Гагазет
+<br /> c4d[1] 1 => 3 - убили Бориса, зашли в комнату со сферой
+|- style="vertical-align:top;"
+|VAR
+|0xC4E
+|1
+|'''Missions - Mt. Gagazet f2 [--------]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC4F
+|1
+|'''Missions - Zanarkand f1 [------1-]'''<br /> c4f[1]: 0 => 2 закончили миссию в Занарканде
+|- style="vertical-align:top;"
+|VAR
+|0xC50
+|1
+|'''Missions - Zanarkand f2 [--------]'''
+|- style="vertical-align:top;"
+|VAR
+|0xC51
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC55
+|1
+|'''SPReq - Fraction choose: 1=Youth League, 2=New Yewon'''
+|- style="vertical-align:top;"
+|VAR
+|0xC56
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC58
+|1
+|'''Cutscene flag 1'''<br />переменный флаг
+|- style="vertical-align:top;"
+|VAR
+|0xC59
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC5C
+|1
+|'''Treasure Sphere video flag'''
+|- style="vertical-align:top;"
+|VAR
+|0xC5D
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC60
+|1
+|'''SPReq - Cid: [------10]'''<br /> c60[0] 0 => 1 Told Cid `You bet I do&#33;`
+<br /> c60[1] 1 => 3 ch2, Thunder Plains, разговор с Сидом
+
+|- style="vertical-align:top;"
+|VAR
+|0xC61
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC64
+|1
+|'''SPReq - DIGGING: 1=хотим копать!, 3=showed letter to Nhadala'''<br /> c64[0] 0 => 1 <br /> хотим копать&#33;
+<br /> c64[1] 1 => 3 <br /> показали письмо Надале
+
+|- style="vertical-align:top;"
+|VAR
+|0xC65
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC68
+|1
+|'''SPReq - Clasko1 [---43--0]'''<br /> c68[0] 0 => 1 Mushroom Road, взяли Класко на корабль <br /> &#33; 1 = КЛАСКО НА КОРАБЛЕ, 0 = не на корабле
+<br /> c68[4] 1 => 16 ch2, Класко отвлекает eater`а от Калли &#33;{-1+16}
+<br /> c68[4] 16 => 1 ch2, Mi`ihen Road, взяли Класко, Калли и чокобо на корабль
+<br /> c68[2] 1 => 4 ch2, пришли за Класко на бывшую арену монстров
+<br /> c68[3] 4 => 8 ch2, Calm Lands, перебили 5 монстров, сценка с элементалем
+|- style="vertical-align:top;"
+|VAR
+|0xC69
+|1
+|'''SPReq - Clasko2: [1]wants to be chocobo farmer'''<br /> с69: 0 => 1 Mushroom Road, Класко жалуется, что хочет Чокобо
+
+|- style="vertical-align:top;"
+|VAR
+|0xC6A
+|1
+| c6a: 0 => 2 ch2, Mi`ihen Road, взяли Класко, Калли и чокобо на корабль
+<br /> c6a: 0 => 2 ch2, Mi`ihen Road, взяли Класко, Калли и чокобо на корабль
+
+|- style="vertical-align:top;"
+|VAR
+|0xC6B
+|1
+|'''Cutscene flag 2'''<br /> c6b: пропускаемая сценка с речью <br /> диалог с обучением сферы сохранения  <br /> СОХРАНЯЕТСЯ В ФАЙЛ❗ 
+<br /> c6b: 2 => 6 карта с hotspot gagazet
+
+|- style="vertical-align:top;"
+|VAR
+|0xC6C
+|2
+|'''Digging: Count by Chapters'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC6E
+|2
+|'''Digging: Count by Chapters'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC70
+|2
+|'''Digging: Count by Chapters'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC72
+|2
+|'''Digging: Count by Chapters'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC74
+|2
+|'''Digging: Count by Chapters'''
+|- style="vertical-align:top;"
+|VAR
+|0xC76
+|10
+| c76: 0 => 10  ответили на 6 вопросов
+<br /> c76: 0 => 10 <br /> ответили на 6 вопросов
+
+|- style="vertical-align:top;"
+|VAR
+|0xC80
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC82
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC84
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC86
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC88
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC8A
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC8C
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC8E
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC90
+|2
+|'''Digging: Salaries'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC92
+|2
+|'''Digging: Salaries'''
+|- style="vertical-align:top;"
+|VAR
+|0xC94
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC95
+|1
+|'''SPReq - Maechen: [0]ends the loooong monologue'''<br /> c95: 0 => 1 закончился монолог деда Maechen
+|- style="vertical-align:top;"
+|VAR
+|0xC96
+|1
+|'''SPReq - O`aka1: [0]get to the Airship'''<br /> c96: 0 => 1 взяли О`аку на корабль
+|- style="vertical-align:top;"
+|VAR
+|0xC97
+|1
+|'''SPReq - Tobli: [0]talked in ch1'''<br /> c97: 0 => 1 разговор с Тобли
+
+|- style="vertical-align:top;"
+|VAR
+|0xC98
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC99
+|1
+|'''Cutscene flag 3'''<br /> пропускаемая сценка с речью 
+<br /> сцены с братцем после гагазет
+|- style="vertical-align:top;"
+|VAR
+|0xC9A
+|1
+|'''Cutscene flag 4'''<br /> 0 => 2 => 0 сценка с Юной в мугле в начале миссии в Люке, типа от первого лица
+<br /> 0 => 1 => 0 сценка с YRP, потом с мугглом в Люке на площади <br /> в Макалании тоже
+|- style="vertical-align:top;"
+|VAR
+|0xC9B
+|1
+|'''Cutscene flag 41'''<br /> сценки в Джозе 
+<br /> и в Calm Lands
+|- style="vertical-align:top;"
+|VAR
+|0xC9C
+|1
+|'''Cutscene flag Besaid'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xC9D
+|1
+|'''Cutscene flag 5'''<br />пропускаемая сценка с речью
+|- style="vertical-align:top;"
+|VAR
+|0xC9E
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xC9F
+|1
+|'''Cutscene flag 6'''<br /> 0 => 1 повторное посещение Люки - вошли в раздевалки с Рином 
+<br /> 0 => 1 Биканель - интро в Биканеле
+
+|- style="vertical-align:top;"
+|VAR
+|0xCA0
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xCA1
+|1
+|'''SPReq - Shinra placing comm spheres f4 [765---10]'''<br /> [0] `Shinra scene placing a comm sphere in Besaid`
+<br /> [1] `Shinra seen placing a comm sphere in Kilika`
+<br /> [5] `Shinra seen placing a comm sphere in Djose Temple`
+<br /> [6] `Shinra seen placing a comm sphere at Moonflow`
+<br /> [7] `Shinra seen placing a comm sphere at Guadosalam`
+|- style="vertical-align:top;"
+|VAR
+|0xCA2
+|1
+|'''SPReq - Shinra placing comm spheres f5 [765--210]'''<br /> [0] `Shinra seen placing a comm sphere at Thunder Plains`
+<br /> [1] `Shinra seen placing a comm sphere at Macalania`
+<br /> [2] `Shinra seen placing a comm sphere at Bevelle`
+<br /> [5] `Shinra seen placing a comm sphere in Gagazet`
+<br /> [6] `Shinra seen placing a comm sphere in Zanarkand`
+<br /> [7] `Shinra seen placing a comm sphere at Macalania Agency`
+|- style="vertical-align:top;"
+|VAR
+|0xCA3
+|1
+|'''SPReq - Automatic install comm spheres f1 [------10]'''<br /> [0] `Automatic install when visiting bridge to Gagazet`
+<br /> [1] `Automatic install on scene of hover driving to cactuar nation`
+
+|- style="vertical-align:top;"
+|VAR
+|0xCA4
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xCA5
+|1
+|'''SPReq - Djose Temple, ch1: [1]just after intro'''<br /> ca5: 0 => 1 <br /> Джозе после интро
+
+|- style="vertical-align:top;"
+|VAR
+|0xCA6
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xCA8
+|4
+|'''GREENS__CurrBattle_Nutritive'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xCAC
+|4
+|'''GREENS__LastReplenishBattleCounter_Nutritive'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xCB0
+|4
+|'''GREENS__CurrBattlePayed_Junk'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xCB4
+|4
+|'''GREENS__LastReplenishBattleCounter_Junk'''
+|- style="vertical-align:top;"
+|ARRAY4
+|0xCB8
+|4
+|'''Chocobo Ranch: Run Start BattleCount'''<br />
+|- style="vertical-align:top;"
+|ARRAY14
+|0xCC8
+|4
+|'''Chocobo Ranch: Feeded Greens'''
+|- style="vertical-align:top;"
+|VAR
+|0xD00
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xD04
+|1
+|'''Chocobo is eating in current battle'''<br /> d04: 0 => 1 <br /> накормили чокобо 
+<br /> d04: 1 => 0 <br /> вышли из боя
+
+|- style="vertical-align:top;"
+|VAR
+|0xD05
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xD08
+|1
+|'''Chocobo Nature in current battle'''<br /> d08: 0 => 2  чокобо в бою❗ цифра, видимо, означает уровень/вид чокобо, после боя сбрасывается в 0
+<br /> d08: 0 => 1  другой бой
+
+|- style="vertical-align:top;"
+|VAR
+|0xD09
+|3
+|
+
+|- style="vertical-align:top;"
+|ARRAY4
+|0xD0C
+|4
+|'''Greens: fresh counts'''
+|- style="vertical-align:top;"
+|VAR
+|0xD1C
+|9
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xD25
+|1
+|'''Chocobo Ranch: Runned Flags'''
+|- style="vertical-align:top;"
+|VAR
+|0xD26
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xD27
+|1
+|'''Chocobo Ranch: total count'''<br />
+|- style="vertical-align:top;"
+|ARRAY14
+|0xD28
+|1
+|'''Chocobo Ranch: Levels'''<br />
+|- style="vertical-align:top;"
+|ARRAY14
+|0xD36
+|1
+|'''Chocobo Ranch: MaxLvls'''<br />
+|- style="vertical-align:top;"
+|ARRAY4
+|0xD44
+|1
+|'''Chocobo Ranch: Runner Suitables'''<br />
+|- style="vertical-align:top;"
+|ARRAY4
+|0xD48
+|1
+|'''Chocobo Ranch: Runer Destinations'''<br />
+|- style="vertical-align:top;"
+|ARRAY14
+|0xD4C
+|1
+|'''Chocobo Ranch: Natures'''<br />
+|- style="vertical-align:top;"
+|ARRAY14
+|0xD5A
+|1
+|'''Chocobo Ranch: Hearts'''
+|- style="vertical-align:top;"
+|VAR
+|0xD68
+|28
+|0xD68 - 0xD83<br /> отправили первого чокобо (normal) в Занарканд (average)
+<br /> отправили первого чокобо (normal) в Бисайд (well)
+<br /> d68: 19 <br /> 15
+<br /> d76: 61 <br /> 78
+<br /> отправили второго чокобо (normal) в Занарканд (average)
+<br /> отправили второго чокобо (normal) в Килику (unsuit)
+<br /> d69: 19 <br /> 30
+<br /> d77: 61 <br /> 42
+<br /> отправили третьего чокобо (bold) в Занарканд (average)
+<br /> отправили третьего чокобо (normal) в Миихен (average)
+<br /> d6a: 19 <br /> 20
+<br /> d78: 61 <br /> 60
+<br /> отправили четвертого чокобо (normal) в Гагазет (average)
+<br /> d6b: 0 => 19
+<br /> d79: 0 => 61
+<br /> отправили первого чокобо на Бисайд
+<br /> d68: 0 => 30 <br /> потерянные hearts
+<br /> d76: 0 => 42 
+<br /> отправили второго чокобо на Миихен
+<br /> d69: 0 => 20
+<br /> d77: 0 => 60
+<br /> отправили третьего чокобо на Джозе
+<br /> d6a: 0 => 15  <br /> потерянные hearts
+<br /> d78: 0 => 78
+
+|- style="vertical-align:top;"
+|VAR
+|0xD84
+|1
+|'''Greens: nutritive grow proportions'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xD85
+|1
+|'''Greens: nutritive grow proportions'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xD86
+|1
+|'''Greens: nutritive grow proportions'''
+|- style="vertical-align:top;"
+|VAR
+|0xD87
+|1
+| d87: 0 => 1 ch2, Calm Lands, закончили миссию, разблокировали ловлю чокобо
+<br /> d87: 0 => 1 ch2, Calm Lands, закончили миссию, разблокировали ловлю чокобо
+
+|- style="vertical-align:top;"
+|VAR
+|0xD88
+|1
+| d88: 0 => 1 ch2, закончили миссию в Макалании по поиску музыкантов
+<br /> d88: 0 => 1 ch2, закончили миссию в Макалании по поиску музыкантов
+
+|- style="vertical-align:top;"
+|VAR
+|0xD89
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xD8A
+|1
+|'''SPReq - Ronso children: [------10]'''<br /> d8a: 0 => 1 Гагазет, глава 1, закончили диалог с Гариком
+<br /> d8a: 1 => 3 ch2, Calm Lands, разговор с детишками-ронсо
+
+|- style="vertical-align:top;"
+|VAR
+|0xD8B
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xD8D
+|1
+| d8d: 0 => 2 просмотр 1-й сферы;  
+<br /> d8d: 0 => 2 просмотр 1-й сферы;  
+<br /> d8d: 2 => 0 выход из меню сфер 
+<br /> d8d: 0 => 2 просмотр crimson report 1;  
+<br /> d8d: 2 => 0 выход из меню сфер 
+<br /> d8d: 0 => 2 просмотр crimson record 7  
+<br /> d8d: 2 => 0 выход из меню сфер 
+
+|- style="vertical-align:top;"
+|VAR
+|0xD8E
+|42
+| d8e: 0 => 2 ch2, закончена миссия на Бисайде
+<br /> d8e: 0 => 2 ch2, закончена миссия на Бисайде
+
+|- style="vertical-align:top;"
+|VAR
+|0xDB8
+|1
+|'''SPReq - Floating Ruins [4]mission started'''<br /> db8: 0 => 4 спрыгиваем с Цельсия в миссию гагазет
+
+|- style="vertical-align:top;"
+|VAR
+|0xDB9
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xDBC
+|4
+|типа, отношения с Ронсо?<br /> Гагазет, глава 1, Гарик
+<br /> dbc: 0 => 1 выбрали 2-й пункт
+<br /> dbc: 0 => 255 выбрали 3-й пункт
+<br /> dbd: 0 => 255 выбрали 3-й пункт
+<br /> dbe: 0 => 255 выбрали 3-й пункт
+<br /> dbf: 0 => 255 выбрали 3-й пункт
+
+<br /> Гагазет, глава 1, ронсо в пещере
+<br /> dbc: 1 => 2 a change for the better, i hope
+<br /> dbc: 1 => 0 i...see
+
+<br /> Гагазет, глава 1, женщина-ронсо возле Кимари
+<br /> dbc: 1 => 2 выбрали 1-й пункт
+<br /> dbc: 255 => 254 выбрали 3-й пункт
+
+<br /> Гагазет, глава 1, параноик справа от Кимари
+<br /> dbc: 2 => 1 выбрали 1-й пункт
+<br /> dbc: 2 => 3 выбрали 2-й пункт
+
+|- style="vertical-align:top;"
+|VAR
+|0xDC0
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xDC4
+|2
+|'''EXPERIMENTASSEMBLY__A__Attack'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDC6
+|2
+|'''EXPERIMENTASSEMBLY__S__Attack'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDC8
+|2
+|'''EXPERIMENTASSEMBLY__Z__Attack'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDCA
+|2
+|'''EXPERIMENTASSEMBLY__A__Defense'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDCC
+|2
+|'''EXPERIMENTASSEMBLY__S__Defense'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDCE
+|2
+|'''EXPERIMENTASSEMBLY__Z__Defense'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDD0
+|2
+|'''EXPERIMENTASSEMBLY__A__Special'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDD2
+|2
+|'''EXPERIMENTASSEMBLY__S__Special'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDD4
+|2
+|'''EXPERIMENTASSEMBLY__Z__Special'''
+|- style="vertical-align:top;"
+|VAR
+|0xDD6
+|14
+|
+
+<br /> dd8: 0 => 11 выбрали `rest` в cabin&#124;ch1;
+<br /> dd8: 0 => 15 то-же самое действие в другой игре...
+<br /> dd8: 15 => 23 выбрали `rest` в cabin&#124;ch2;
+
+|- style="vertical-align:top;"
+|VAR
+|0xDE4
+|4
+|'''PR: OpenAir rate'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDE8
+|4
+|'''PR: Argent rate'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDEC
+|4
+|'''BrideHunt: rate'''
+|- style="vertical-align:top;"
+|VAR
+|0xDF0
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xDF4
+|10
+|'''PR: OpenAir pitched NPC (mask)'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xDFE
+|10
+|'''PR: Argent pitched NPC (mask)'''
+|- style="vertical-align:top;"
+|VAR
+|0xE08
+|1
+| e08: 0 => 1 открыт диалог PR&BH: moonflow - south bank road&#124;женщина в красном 
+<br /> e08: 0 => 1 открыт диалог PR&BH: moonflow - south bank road&#124;женщина в красном 
+<br /> e08: 0 => 2 открыт диалог PR&BH - подписаны только на PR❗
+
+|- style="vertical-align:top;"
+|VAR
+|0xE09
+|1
+| e09: 0 => 1 подписались на PR OpenAir
+<br /> e09: 0 => 1 подписались на PR OpenAir
+<br /> e09: 0 => 2 подписались на PR Argent
+
+|- style="vertical-align:top;"
+|VAR
+|0xE0A
+|1
+| e0a: 0 => 1 подписались на PR OpenAir
+<br /> e0a: 0 => 1 подписались на PR OpenAir
+<br /> e0a: 0 => 1 подписались на PR Argent
+<br /> e0a: 1 => 3 подписались в сваты
+
+|- style="vertical-align:top;"
+|VAR
+|0xE0B
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xE0C
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xE10
+|10
+|'''BrideHunt: pitched NPC (mask)'''
+|- style="vertical-align:top;"
+|VAR
+|0xE1A
+|6
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xE20
+|1
+|'''actor view animation flag'''<br />e20 - просмотр истории монстра
+|- style="vertical-align:top;"
+|VAR
+|0xE21
+|23
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xE38
+|4
+|'''Total FLEE'''
+|- style="vertical-align:top;"
+|VAR
+|0xE3C
+|309
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xF71
+|8
+|'''1st time dress change flags'''<br />флаги анимаций переодеваний
+|- style="vertical-align:top;"
+|VAR
+|0xF79
+|11
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xF84
+|2
+|'''animation CreatureId???'''<br /> если f85 == 0 - МЕНЯЕТСЯ ПРИ ПРОСМОТРАХ ВИДЕО❗
+<br /> f84: 0 => 10 (0A) первый мультик новой игры
+<br /> f84: 10 => 0 (00) песня кончилась - перед битвой
+
+|- style="vertical-align:top;"
+|VAR
+|0xF86
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xF88
+|1
+|'''SPReq - Farplane, Ch.3 [------1-]'''<br /> f88[1] `Four whistles heard in Farplane, Ch.3`
+
+|- style="vertical-align:top;"
+|VAR
+|0xF89
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xF8A
+|1
+|'''CHESTS Luca [-----210]'''<br /> f8a[0] 0 => 1 <br /> сундук с Thunder Spawn GG
+<br /> f8a[1] 1 => 3 <br /> сундук с Lunar Curtain x2 <br /> флаг скидывается при выходе из игры...
+<br /> f8a[2] 2 => 6 <br /> тот-же сундук в ch2❗
+
+|- style="vertical-align:top;"
+|VAR
+|0xF8B
+|7
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xF92
+|2
+|'''PR/BH: current NPC points'''<br /> f92: 0 => 128 вариант на 1 балл 0x80
+<br /> f93: 0 => 63 вариант на 1 балл 0x3F
+<br /> f92: 0 => 0 вариант на 2 балла 0x00
+<br /> f93: 0 => 64 вариант на 2 балла 0x40
+<br /> f92: 0 => 64 вариант на 3 балла 0x40
+<br /> f93: 0 => 64 вариант на 3 балла 0x40
+<br /> f92: 0 => 160 вариант на 5 баллов 0xA0
+<br /> f93: 0 => 64 вариант на 5 баллов 0x40
+
+|- style="vertical-align:top;"
+|VAR
+|0xF94
+|1
+|'''PR/BH menu: selected option'''<br />номер выбранного пункта меню PR&BH: 1 - PR, 2 - BH; 1 => n в меню вариантов рекламы выбран n-й вариант
+|- style="vertical-align:top;"
+|VAR
+|0xF95
+|1
+|'''PR/BH menu: 1st time opened'''<br />0 => 10 открыт диалог PR&BH, 10 => 0 второй раз отрыт этот диалог
+|- style="vertical-align:top;"
+|VAR
+|0xF96
+|26
+|
+
+<br /> faf: 0 => 1 ch2, Mi`ihen Road&#124;взяли Класко, Калли и чокобо на корабль
+
+|- style="vertical-align:top;"
+|VAR
+|0xFB0
+|1
+|'''Via Infinito Floor (readonly)'''
+|- style="vertical-align:top;"
+|VAR
+|0xFB1
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xFB2
+|2
+|'''Current Location progress'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xFB4
+|4
+|'''Besaid Progress'''<br /> fb4: 0 => 1 intro Бисайда
+<br /> fb4: 1 => 2 Lulu: welcome back
+<br /> fb4: 2 => 3 сценка с Лулу на уступе над деревней
+<br /> fb4: 3 => 4 вернулись в деревню
+<br /> fb4: 4 => 5 Лулу зашла в палатку
+<br /> fb4: 5 => 8 проснулись
+<br /> fb4: 8 => 9 разговор с Лулу поутру
+<br /> fb4: 9 => 10 начата миссия
+<br /> fb4: 10 => 20 диалог с Ваккой
+<br /> fb4: 20 => 21 Brother: This is Brother. You alright&#124;Yuna?
+<br /> fb4: 21 => 22 взяли сферу
+<br /> fb4: 22 => 23 второй диалог с Ваккой
+<br /> fb4: 23 => 24 просмотр сферы Бесайд
+<br /> fb4: 24 => 25 закончена миссия
+<br /> fb4: 25 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFB8
+|4
+|'''Kilika Progress'''<br /> fb8: 0 => 1 вошли в Килику
+<br /> fb8: 1 => 2 `Barthello: Dona&#33;`
+<br /> fb8: 2 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFBC
+|4
+|'''Luca progress'''<br /> fbc: 0 => 1 <br /> закончена миссия в Люке
+<br /> fbc: 1 => 2 <br /> повторное посещение Люки - вошли в раздевалки с Рином
+<br /> fbc: 2 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFC0
+|4
+|'''Mi`ihen Road progress'''<br /> fc0: 0 => 1 вошли на Миихен-Роуд
+<br /> fc0: 1 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFC4
+|4
+|'''Mushroom Rock progress'''<br /> fc4: 0 => 1 Mushroom Road&#124;после сценки Яйбала и Класко
+<br /> fc4: 1 => 2 Закончили миссию в Mushroom Rock
+<br /> fc4: 2 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFC8
+|4
+|'''Djose Temple progress'''<br /> fc8: 0 => 1 <br /> Джозе после интро
+<br /> fc8: 1 => 3 <br /> Джозе&#124;хотим копать&#33;
+<br /> fc8: 3 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFCC
+|4
+|'''Moonflow progress'''<br /> fcc: 3 => 0 закончена глава 1
+<br /> fcc: 0 => 1 Moonflow&#124;первое посещение&#124;вернули управление
+<br /> fcc: 1 => 2 разговор с Тобли
+<br /> fcc: 1 => 3 довели гипелло без потерь
+
+|- style="vertical-align:top;"
+|VAR
+|0xFD0
+|4
+|'''Guadosalam progress'''<br /> fd0: 0 => 1 вход в Гуадосалам
+<br /> fd0: 1 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFD4
+|4
+|'''Thunder Plains progress'''<br /> fd4: 0 => 1 intro Thunder Plains
+<br /> fd0: 1 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFD8
+|4
+|'''??? progress'''<br /> fd8: 1 => 2 ch2, начали миссию по поиску музыкантов в Макалании
+<br /> fd8: 2 => 3 ch2, закончили миссию по поиску музыкантов в Макалании
+
+|- style="vertical-align:top;"
+|VAR
+|0xFDC
+|4
+|'''Macalania Woods progress'''<br /> fdc: 0 => 1 взяли О`аку на корабль
+<br /> fdc: 1 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFE0
+|4
+|'''Bikanel Desert progress'''<br /> fe0: 0 => 1 <br /> поговорили с Pilot в Биканеле  <br /> НЕ СМОГ ВОСПРОИЗВЕСТИ&#124;возможно&#124;если говорить без письма от Гиппала <br /> после Надалы&#124;оказывается...
+<br /> fe0: 0 => 2 <br /> показали письмо Надале
+<br /> fe0: 3 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFE4
+|4
+|'''Bevelle progress'''<br /> fe4: 0 => 1 <br /> Бевель&#124;ch1&#124;Баралай ушел
+<br /> fe4: 1 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFE8
+|4
+|'''Calm Lands progress'''<br /> fe8: 0 => 1 Calm Lands&#124;сценка с бегами койотов
+<br /> fe8: 1 => 2 подписались на PR OpenAir
+<br /> fe8: 0 => 2 подписались на PR Argent
+<br /> fe8: 2 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFEC
+|4
+|'''Mt. Gagaset progress'''<br /> fec: 0 => 1 Гагазет&#124;глава 1&#124;закончили диалог с Гариком
+<br /> fec: 1 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFF0
+|4
+|'''Zanarkand progress'''<br /> ff0: 0 => 1 первый вход в Занарканд
+<br /> ff0: 1 => 2 диалог с Исаару на входе в Занарканд
+<br /> ff0: 2 => 3 сценка с первым гуном
+<br /> ff0: 3 => 4 разговор с Сидом
+<br /> ff0: 4 => 5 ????: Muahahahaha&#33;
+<br /> ff0: 5 => 6 закончили миссию в Занарканде
+<br /> ff0: 6 => 0 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0xFF4
+|1
+|'''SPReq - O`aka2: [1]Get on the Airship'''<br /> ff4: 0 => 1 взяли О`аку на корабль
+
+|- style="vertical-align:top;"
+|VAR
+|0xFF5
+|9
+|
+
+<br /> ff8: 0 => 1 ch2, пришли за Класко на бывшую арену монстров
+<br /> ff8: 1 => 3 сразу за предудущим
+<br /> ff8: 3 => 4 ch2, Calm Lands&#124;началась миссии по очистке ранчо
+<br /> ff8: 4 => 5 ch2, Calm Lands&#124;перебили 5 монстров&#124;сценка с элементалем
+<br /> ff8: 5 => 6 ch2, Calm Lands&#124;закончили миссию&#124;разблокировали ловлю чокобо
+
+<br /> ffc: 0 => 4 ch2, Guadosalam&#124;поговорили с гипелло&#124;он проболтался про she-goon на дороге в Джозе
+
+<br /> ffd: 0 => 64 просмотрели Crimson Record 7
+
+|- style="vertical-align:top;"
+|VAR
+|0xFFE
+|1
+|'''SPReq - Crimson Report 1: [1]viewed'''<br />ffe: 0 => 1 просмотр crimson report 1
+|- style="vertical-align:top;"
+|VAR
+|0xFFF
+|1
+|
+
+|- style="vertical-align:top;"
+|ARRAY64
+|0x1000
+|2
+|'''EntryCoins Values'''<br />
+|- style="vertical-align:top;"
+|ARRAY64
+|0x1080
+|1
+|'''EntryCoins Counts'''<br />
+|- style="vertical-align:top;"
+|ARRAY64
+|0x10C0
+|1
+|'''EntryCoins Numbers'''<br />
+|- style="vertical-align:top;"
+|ARRAY4
+|0x1100
+|2
+|'''SBMatch: EntryCoins Values'''<br />
+|- style="vertical-align:top;"
+|ARRAY4
+|0x1108
+|1
+|'''SBMatch: EntryCoins Counts'''
+|- style="vertical-align:top;"
+|VAR
+|0x110C
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x1110
+|1
+|'''SB: Selected Coin Trait'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x1111
+|4
+|'''SBMatch: Traits of selected coins'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x1115
+|8
+|'''Known Coins flags'''
+|- style="vertical-align:top;"
+|VAR
+|0x111D
+|25
+|
+
+<br /> 1130: 0 => 132 <br /> первый раз встретили Ангра-Майню
+<br /> 1131: 0 => 22 <br /> первый раз встретили Ангра-Майню
+<br /> 1132: 0 => 5 <br /> первый раз встретили Ангра-Майню
+<br /> 1134: 0 => 1 <br /> первый раз встретили Ангра-Майню
+<br /> 1135: 0 => 80 <br /> первый раз встретили Ангра-Майню
+
+|- style="vertical-align:top;"
+|VAR
+|0x1136
+|1
+|'''SPReq - Trommel: [1]goes from Macalania out'''<br /> F0A: 0 => 1 Троммель устал&#124;Троммель уходит-))
+
+|- style="vertical-align:top;"
+|VAR
+|0x1137
+|5
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x113C
+|1
+|'''Pods count'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x113D
+|8
+|'''PODS'''<br />
+|- style="vertical-align:top;"
+|ARRAY8
+|0x1145
+|1
+|'''creatures start lvls'''<br />
+|- style="vertical-align:top;"
+|ARRAY8
+|0x114D
+|1
+|'''creatures tale lvls'''<br />❗ ОБНОВЛЯЮТСЯ ТОЛЬКО ПРИ ВОЗВРАТЕ В ПЕРВОЕ МЕНЮ CREATURE CREATOR&#33;
+|- style="vertical-align:top;"
+|VAR
+|0x1155
+|1
+|'''`release` progress flag'''<br />1 - подтвердили, 5 - сценка, 4 - сценка закончилась
+|- style="vertical-align:top;"
+|VAR
+|0x1156
+|1
+|'''Unk_f2a'''<br />creature ending animation flags&#124;MENUf2a - f2b - флаги анимации эндинга монстра
+|- style="vertical-align:top;"
+|VAR
+|0x1157
+|1
+|'''Unk2_f2b'''<br />f2b: 0 => 18dialog про Empty Heart добавленный в bsim; f2b: 26 => 0 - не диалог(
+|- style="vertical-align:top;"
+|VAR
+|0x1158
+|1
+|'''bestiary page'''<br />0xF2C - текущая открытая страница в бестиарии
+|- style="vertical-align:top;"
+|VAR
+|0x1159
+|51
+|'''UNK__0x1159'''
+|- style="vertical-align:top;"
+|VAR
+|0x118C
+|1
+| 118c: 0 => 1 Братец зовет на мостик после посещения cabin
+<br /> 118c: 0 => 1 Братец зовет на мостик после посещения cabin
+<br /> 118c: 1 => 2 закончена глава 1
+
+|- style="vertical-align:top;"
+|VAR
+|0x118D
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x1190
+|1
+|'''Story competion on MAP SCREEN'''<br />story completion ON MAP SCREEN
+|- style="vertical-align:top;"
+|VAR
+|0x1191
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x1194
+|4
+|'''O`aka`s debt'''<br />0xF68 - 0xF6B❗&#33;НЕ 4 байта...
+|- style="vertical-align:top;"
+|VAR
+|0x1198
+|1
+| 1198: 0 => 1 после интро
+<br /> 1198: 0 => 1 после интро
+<br /> 1198: 0 => 1 (01) <br /> начало игры
+
+|- style="vertical-align:top;"
+|VAR
+|0x1199
+|3
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x119C
+|1
+|'''SPReq - DIFFERENT FLAGS Ch.1 f1 [7654321-]'''<br /> f70: 0 => 2 - первая сценка на Цельсии
+<br /> f70: 186 => 190 диалог с Исаару на входе в Занарканд
+<br /> f70: 2 => 10 началась гонка в гагазет
+<br /> f70: 10 => 26 закончили миссию в Mushroom Rock
+<br /> f70: 26 => 58 началась сценка осады агенства Рина/О`аки коллекторами 
+<br /> f70: 190 => 254 Бисайд&#124;зашли в палатку крестоносцев
+<br /> f70: 10 => 138 Гагазет&#124;глава 1&#124;закончили диалог с Гариком
+
+|- style="vertical-align:top;"
+|VAR
+|0x119D
+|1
+|'''SPReq - DIFFERENT FLAGS Ch.1 f2 [7--432-0]'''<br /> f71: 20 => 21 Джозе&#124;сразу после интро <br /> Yuna: ... but now...
+<br /> f71: 16 => 20 Гагазет&#124;глава 1&#124;закончили диалог с Гариком
+<br /> f71: 16 => 24 Mushroom Road&#124;после сценки Яйбала и Класко
+<br /> f71: 0 => 16 началась гонка в гагазет
+<br /> f71: 29 => 157 ch2, сценка с репортажем Шелинды в Люке
+
+|- style="vertical-align:top;"
+|VAR
+|0x119E
+|1
+|'''SPReq - DIFFERENT FLAGS Ch.1 f3 [-6543-10]'''<br /> f72: 110 => 111 разговор с Сидом в Занарканде
+<br /> f72: 12 => 14 - просмотр 1-й сферы 
+<br /> f72: [3]+[2] 0 => 12 - первая сценка на Цельсии; 
+<br /> f72: 78 => 110 разговор с Тобли
+<br /> f72: 14 => 78 Dona: Well&#124;look who we have here.
+
+|- style="vertical-align:top;"
+|VAR
+|0x119F
+|1
+|'''SPReq - DIFFERENT FLAGS Ch.1 f4 [76543210]'''<br /> f73: 72 => 73 Троммель просит прощения
+<br /> f73: 8 => 10 Биканель&#124;поговорили еще раз с мужиком слева от ховера - Надала приехала
+<br /> f73: 123 => 127 сценка с охраной перед воротами перед миссией
+<br /> f73: 0 => 8 - первая сценка на Цельсии
+<br /> f73: 107 => 123 диалог с Пасе
+<br /> f73: 75 => 107 Баралай здоровается в Бевеле
+<br /> f73: 8 => 72 Килика&#124;Barthello: Dona&#33;`
+<br /> f73: 127 => 255 Calli: It`s me&#124;Calli&#33;
+
+
+|- style="vertical-align:top;"
+|VAR
+|0x11A0
+|1
+|'''SPReq - DIFFERENT FLAGS Ch.1 f5 [76543-1-]'''<br /> f74: 248 => 250 сценка во 2-й главе&#124;где Aurochs жалуются на Беклема...
+<br /> f74: [7]+[3] 0 => 136 - первая сценка на Цельсии
+<br /> f74: 200 => 216 нашли crimson sphere 9&#124;уроненную толстым и тощим у пещеры
+<br /> f74: 216 => 248 начали разговор с дедом Maechen
+<br /> f74: 136 => 200 Mushroom Road&#124;после сценки Яйбала и Класко (возможно&#124;как-то связано с охотой за толстым и тощим)
+
+|- style="vertical-align:top;"
+|VAR
+|0x11A1
+|1
+|'''SPReq - DIFFERENT FLAGS Ch.1 f6 [7-543210]'''<br /> f75: 190 => 191 ch2, Calm Lands&#124;разговор с детишками-ронсо
+<br /> f75: 0 => 2 - первая сценка на Цельсии
+<br /> f75: 34 => 38 <br /> повторное посещение Люки - вошли в раздевалки с Рином
+<br /> f75: 182 => 190 зашли в палатку к Лулу
+<br /> f75: 34 => 50 Люсиль не пускает нас в YL HQ
+<br /> f75: 2 => 34 началась гонка в гагазет
+<br /> f75: 54 => 182 intro Бисайда
+
+|- style="vertical-align:top;"
+|VAR
+|0x11A2
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x11A6
+|1
+|'''Al Bhed Dictionary count'''
+|- style="vertical-align:top;"
+|VAR
+|0x11A7
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x11A8
+|2
+|'''Dog Hunt: Record'''
+|- style="vertical-align:top;"
+|VAR
+|0x11AA
+|2
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x11AC
+|1
+|'''SPReq - Yuna Flags 2 [---43210]'''<br /> f80: 0 => 1 - самое начало - после песни
+<br /> f80: 1 => 3 - Юна присоединилась
+<br /> f80: 3 => 7 Юна танцует
+<br /> f80: 23 => 31 сон закончился
+<br /> f80: 7 => 23 ch2 посмотрели сферу с Вегнаганом
+
+|- style="vertical-align:top;"
+|VAR
+|0x11AD
+|1
+|SPReq 0xF81
+|- style="vertical-align:top;"
+|VAR
+|0x11AE
+|2
+|'''Theatre VIDEO SPHERES (mask)'''
+|- style="vertical-align:top;"
+|VAR
+|0x11B0
+|1
+|f84: 0 => 255вошли в театр сфер
+|- style="vertical-align:top;"
+|VAR
+|0x11B1
+|1
+|f85: 0 => 3вошли в театр сфер
+|- style="vertical-align:top;"
+|VAR
+|0x11B2
+|8
+|0xF86
+|- style="vertical-align:top;"
+|VAR
+|0x11BA
+|7
+|'''Theatre MUSIC SPHERES (mask)'''
+|- style="vertical-align:top;"
+|VAR
+|0x11C1
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x11C5
+|1
+|'''Dog Hunt: Level'''
+|- style="vertical-align:top;"
+|VAR
+|0x11C6
+|2
+|
+
+|- style="vertical-align:top;"
+|ARRAY8
+|0x11C8
+|[[CREATUREID4.map]]
+|'''creatures in party'''
+|- style="vertical-align:top;"
+|ARRAY8
+|0x11E8
+|1
+|'''CC__CREATURE[]__UnknownByte'''<br />11e8: 0 => 2 (02) дали Братца
+|- style="vertical-align:top;"
+|VAR
+|0x11F0
+|1
+|'''UNK__0x11F0'''<br /> .fc4: 0 => 1 и 1 -> 0 пойман Shantak in miihen&#124;после приема опять в 1
+<br /> .fc4: 1 => 2 и 2 => 1  пойман divebeak in miihen&#124;после приема опять в 2; 2=>1=>2 открытие меню СС после загрузки 
+<br /> .fc4: 0 => 1 пойман первый монстр за ход
+<br /> .fc4: 1 => 2 пойман второй монстр за ход
+
+<br /> ❗ fc4: 35 => 1 <br /> при выходе из меню ловли❗
+<br /> загрузка
+<br /> 0:Shantak - 1:Behemoth - 2:Anole - 3:Coeurl
+<br /> fc4 = 01
+
+<br /> fc4: 1 => 0 <br /> отпускаем Shantak
+
+|- style="vertical-align:top;"
+|VAR
+|0x11F1
+|1
+|'''creatures captured (can be more than 8!)'''<br />если в отряде уже 8 монстров, тут будет 9 до выхода из меню замены
+|- style="vertical-align:top;"
+|VAR
+|0x11F2
+|2
+| ❗ fc6: 26 => 0  при выходе из меню ловли❗
+<br /> ❗ fc6: 26 => 0 <br /> при выходе из меню ловли❗
+<br /> fc6: 0 => 1 пойман Iron Giant in miihen
+<br /> fc6: 1 => 2 пойман Shantak in miihen
+
+<br /> fc6: 2 => 3  поймали behemoth in zanarkand
+<br /> fc6: 3 => 2 => 3 вышли из bsim в меню СС... кстати&#124;тут обновляются tale lvl
+<br /> fc6: 3 => 2 отпустили Iron Giant 
+<br /> ничего не изменилось&#124;когда поймали Sallet
+
+<br /> fc6: 02
+<br /> fc7: 00
+
+<br /> fc6: 2 => 1 <br /> отпустили Shantak
+<br /> fc6: 1 => 0 <br /> отпустили Behemoth
+
+|- style="vertical-align:top;"
+|VAR
+|0x11F4
+|25
+|'''Fiend released flags'''<br />флаги отпущенных creatures<br /> Detonator ловится и в 3-й главе&#33;&#33;
+<br /> Dinichtus ловится после кого-то-))
+<br /> 120a: 0 => 1 (01) СС&#124;дали Братца
+
+|- style="vertical-align:top;"
+|VAR
+|0x120D
+|1
+|'''CC__ReleasedCount'''<br />КОЛИЧЕСТВО ОТПУЩЕННЫХ❗RELEASED COUNT или нет<br /> 120d: 0 => 1 (01) СС&#124;дали Братца
+
+|- style="vertical-align:top;"
+|VAR
+|0x120E
+|1
+|'''SPReq - CC Flags 2 [-----210]'''<br /> 120e: 0 => 4 диалог `показать помощь по Creature Creator?`
+<br /> 120e: 4 => 5 отказались от обучения по CC (братец присоединился)
+<br /> 120e: 5 => 7 добавлен podS
+
+|- style="vertical-align:top;"
+|VAR
+|0x120F
+|36
+|'''UNK__0x120F'''
+|- style="vertical-align:top;"
+|VAR
+|0x1233
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x1234
+|4088
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x222C
+|0x4000
+|'''STORY POINTS'''
+|- style="vertical-align:top;"
+|VAR
+|0x622C
+|4
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x6230
+|2048
+|'''GG slots filled'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x6A30
+|1472
+|'''active slot in GG'''<br />выбранный слот в наряде (x64 GG) (x23 characters)23 * 64
+|- style="vertical-align:top;"
+|VAR
+|0x6FF0
+|2080
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x7810
+|2
+|'''Config (2 bytes bitmap)'''
+|- style="vertical-align:top;"
+|VAR
+|0x7812
+|2
+| 7812: 0 => 1 (01) при незагруженной игре
+<br /> 7812: 0 => 1 (01) при незагруженной игре
+
+|- style="vertical-align:top;"
+|VAR
+|0x7814
+|4
+|'''Learned Al Bhed Letters'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x7818
+|4
+|'''Gil'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x781C
+|4
+|'''GENERAL__Unk75F0'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x7820
+|4
+|'''GENERAL__Unk75F4'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x7824
+|4
+|'''Battle Count'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x7828
+|1
+|'''Party order'''<br />ЯВНО-ЖЕ СОСТАВ ОТРЯДА YRP&#124;НО ПОЧЕМУ НУЛИ ПОСЛЕ ЗАГРУЗКИ?
+|- style="vertical-align:top;"
+|VAR
+|0x7829
+|1
+|'''Party order'''<br />ЯВНО-ЖЕ СОСТАВ ОТРЯДА YRP&#124;НО ПОЧЕМУ НУЛИ ПОСЛЕ ЗАГРУЗКИ?
+|- style="vertical-align:top;"
+|VAR
+|0x782A
+|1
+|'''Party order'''<br />ЯВНО-ЖЕ СОСТАВ ОТРЯДА YRP&#124;НО ПОЧЕМУ НУЛИ ПОСЛЕ ЗАГРУЗКИ?
+|- style="vertical-align:top;"
+|VAR
+|0x782B
+|25
+| при незагруженной игре
+<br /> при незагруженной игре
+<br /> 782b: 0 => 1 (01)
+<br /> 782d: 0 => 32 (20)
+<br /> 782e: 0 => 6 (06)
+<br /> 782f: 0 => 32 (20)
+<br /> 783c: 0 => 10 (0A)
+<br /> 783d: 0 => 3 (03)
+
+|- style="vertical-align:top;"
+|VAR
+|0x7844
+|8
+|'''Garment List (bitmaps)'''
+|- style="vertical-align:top;"
+|VAR
+|0x784C
+|1
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x784D
+|29
+|'''???Dress List'''
+|- style="vertical-align:top;"
+|VAR
+|0x786A
+|278
+|
+
+|- style="vertical-align:top;"
+|ARRAY68
+|0x7980
+|2
+|'''Items'''
+|- style="vertical-align:top;"
+|VAR
+|0x7A08
+|376
+|❗ОДНИ НУЛИ❗ скорее всего предметы до количества 0x200
+|- style="vertical-align:top;"
+|ARRAY68
+|0x7B80
+|1
+|'''Items'''
+|- style="vertical-align:top;"
+|VAR
+|0x7BC4
+|188
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x7C80
+|9
+|'''1st time Item count increased'''<br />флаги 1-го получения
+|- style="vertical-align:top;"
+|VAR
+|0x7C89
+|23
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x7CA0
+|9
+|'''1st time Item count decreased'''<br />флаги 1-й продажи
+|- style="vertical-align:top;"
+|VAR
+|0x7CA9
+|23
+|
+
+|- style="vertical-align:top;"
+|ARRAY128
+|0x7CC0
+|2
+|'''Accessories'''<br />
+|- style="vertical-align:top;"
+|ARRAY128
+|0x7DC0
+|1
+|'''Accessories'''<br />
+|- style="vertical-align:top;"
+|ARRAY16
+|0x7E40
+|1
+|'''1st time Accessory count increased'''<br />
+|- style="vertical-align:top;"
+|ARRAY16
+|0x7E50
+|1
+|'''1st time Accessory count decreased'''
+|- style="vertical-align:top;"
+|VAR
+|0x7E60
+|512
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x8060
+|64
+|'''Creature Encounter/Kill flags'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x80A0
+|64
+|'''Creature Encounter/Kill flags'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x80E0
+|64
+|'''Creature Encounter/Kill flags'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0x8120
+|64
+|'''Creature Encounter/Kill flags'''
+|- style="vertical-align:top;"
+|VAR
+|0x8160
+|9
+|'''Key Items Flags'''<br /> 8164: 0 => 16 (10) НАЧАЛО ИГРЫ
+
+|- style="vertical-align:top;"
+|VAR
+|0x8169
+|7
+|
+
+|- style="vertical-align:top;"
+|ARRAY60
+|0x8170
+|2
+|'''Species kill counters'''
+|- style="vertical-align:top;"
+|VAR
+|0x81E8
+|8
+|
+
+|- style="vertical-align:top;"
+|ARRAY23
+|0x81F0
+|[[CHARACTERINFO.map]]
+|'''CHARACTER [] data'''
+|- style="vertical-align:top;"
+|ARRAY9*0x350
+|0x8D70
+|2
+|'''Girls abilities [[]]'''<br />9 blocks by blocksize = 0x6a0 bytes0x250(WORD) commands + 0x100(WORD) auto-abilities
+|- style="vertical-align:top;"
+|ARRAY9*30
+|0xC910
+|2
+|'''Girls [[]] Learning Ability'''<br />
+|- style="vertical-align:top;"
+|ARRAY23
+|0xCB2C
+|[[NAMEINFO.map]]
+|'''Names [[]]'''
+|- style="vertical-align:top;"
+|VAR
+|0xCEC4
+|600
+|
+
+|- style="vertical-align:top;"
+|ARRAY8
+|0xD11C
+|[[NAMEINFO.map]]
+|'''Original names of creatures [[]]'''
+|- style="vertical-align:top;"
+|VAR
+|0xD25C
+|1
+|
+
+|- style="vertical-align:top;"
+|ARRAY3
+|0xD25D
+|[[DRESSCHANGE.map]]
+|'''Dress takeoff counts [{i}]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|0xD36B
+|1
+|'''Dress takeoff counts [{i}]'''
+|- style="vertical-align:top;"
+|VAR
+|0xD36C
+|540
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0xD588
+|3
+|'''Battle Party'''<br /> d588: 0 => 255 (FF) ПЕРЕД ПЕРВОЙ БИТВОЙ на сцене - Юна отсутствует
+|- style="vertical-align:top;"
+|VAR
+|0xD58B
+|11
+|'''Reserved Party'''
+|- style="vertical-align:top;"
+|VAR
+|0xD596
+|26
+|
+
+|- style="vertical-align:top;"
+|ARRAY8
+|0xD5B0
+|[[CREATUREABILITIES.map]]
+|'''CREATURES [[]] ENTRY'''
+|- style="vertical-align:top;"
+|VAR
+|0x14770
+|6904
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x16268
+|2
+|'''CRC sum'''
+|- style="vertical-align:top;"
+|VAR
+|0x1626A
+|34
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x1628C
+|4
+|'''Treasures collected'''
+|- style="vertical-align:top;"
+|VAR
+|0x16290
+|8
+|
+
+|- style="vertical-align:top;"
+|VAR
+|0x16298
+|1
+| 1606c: 0 => 1 после первой практики SB;
+<br /> 1606c: 0 => 1 после первой практики SB;
+<br /> 1606c: 7 => 8 количество матчей SB?
+
+|- style="vertical-align:top;"
+|VAR
+|0x16299
+|
+|
+|}
