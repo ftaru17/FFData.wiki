@@ -2099,7 +2099,7 @@ Total SIZE of MAP: 0x166A0
 |- style="vertical-align:top;"
 |ARRAY15
 |0x52C
-|[[CREATUREID4.map]]
+|[[FFX2CREATUREID4.map]]
 |'''trapped creatures'''
 |- style="vertical-align:top;"
 |VAR
@@ -3630,7 +3630,7 @@ Total SIZE of MAP: 0x166A0
 |- style="vertical-align:top;"
 |ARRAY8
 |0x11C8
-|[[CREATUREID4.map]]
+|[[FFX2CREATUREID4.map]]
 |'''creatures in party'''
 |- style="vertical-align:top;"
 |ARRAY8
@@ -3946,7 +3946,7 @@ Total SIZE of MAP: 0x166A0
 |- style="vertical-align:top;"
 |ARRAY23
 |0x81F0
-|[[CHARACTERINFO.map]]
+|[[FFX2CHARACTERINFO.map]]
 |'''CHARACTER [] data'''
 |- style="vertical-align:top;"
 |ARRAY9*0x350
@@ -3961,7 +3961,7 @@ Total SIZE of MAP: 0x166A0
 |- style="vertical-align:top;"
 |ARRAY23
 |0xCB2C
-|[[NAMEINFO.map]]
+|[[FFX2NAMEINFO.map]]
 |'''Names [[]]'''
 |- style="vertical-align:top;"
 |VAR
@@ -3972,7 +3972,7 @@ Total SIZE of MAP: 0x166A0
 |- style="vertical-align:top;"
 |ARRAY8
 |0xD11C
-|[[NAMEINFO.map]]
+|[[FFX2NAMEINFO.map]]
 |'''Original names of creatures [[]]'''
 |- style="vertical-align:top;"
 |VAR
@@ -3983,7 +3983,7 @@ Total SIZE of MAP: 0x166A0
 |- style="vertical-align:top;"
 |ARRAY3
 |0xD25D
-|[[DRESSCHANGE.map]]
+|[[FFX2DRESSCHANGE.map]]
 |'''Dress takeoff counts [{i}]'''<br />
 |- style="vertical-align:top;"
 |VAR
@@ -4015,7 +4015,7 @@ Total SIZE of MAP: 0x166A0
 |- style="vertical-align:top;"
 |ARRAY8
 |0xD5B0
-|[[CREATUREABILITIES.map]]
+|[[FFX2CREATUREABILITIES.map]]
 |'''CREATURES [[]] ENTRY'''
 |- style="vertical-align:top;"
 |VAR
