@@ -88,7 +88,7 @@ Total SIZE of MAP: 4340
 |- style="vertical-align:top;"
 |ARRAY9
 |0x54
-|&CHARACTERENTRY.map
+|[[CHARACTERENTRY.map]]
 |'''CHAR [[]] data'''<br />
 |- style="vertical-align:top;"
 |VAR
@@ -110,7 +110,7 @@ Total SIZE of MAP: 4340
 |- style="vertical-align:top;"
 |ARRAY200
 |0x77C
-|&MATERIASLOT.map
+|[[MATERIASLOT.map]]
 |'''Materias List'''<br />
 |- style="vertical-align:top;"
 |VAR
@@ -2492,7 +2492,7 @@ Total SIZE of MAP: 4340
 |- style="vertical-align:top;"
 |ARRAY4
 |0xDC4
-|&CHOCOBOINSTABLE.map
+|[[CHOCOBOINSTABLE.map]]
 |'''Breeding: Chocobo [[]] STATS'''<br />0xDC4 - 0xE03
 |- style="vertical-align:top;"
 |VAR
@@ -3883,7 +3883,7 @@ Total SIZE of MAP: 4340
 |- style="vertical-align:top;"
 |ARRAY2SHIFT4
 |0x1084
-|&CHOCOBOINSTABLE.map
+|[[CHOCOBOINSTABLE.map]]
 |'''Breeding: Chocobo [[]] STATS'''<br />0x1084 - 0x10A3
 |- style="vertical-align:top;"
 |VAR
