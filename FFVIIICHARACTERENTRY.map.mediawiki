@@ -1,0 +1,153 @@
+Total SIZE of MAP: 152
+{| border="1" cellpadding="1" cellspacing="1" style="width: 500px;"
+|-
+! scope="col" | Type
+! scope="col" | Address
+! scope="col" | Size
+! scope="col" | Description
+|- style="vertical-align:top;"
+|VAR
+|0
+|2
+|'''CurrHP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|2
+|2
+|'''HPBonus'''<br />
+|- style="vertical-align:top;"
+|VAR
+|4
+|4
+|'''EXP'''<br />
+|- style="vertical-align:top;"
+|VAR
+|8
+|1
+|'''Idx'''<br />
+|- style="vertical-align:top;"
+|VAR
+|9
+|1
+|'''Weapon'''<br />
+|- style="vertical-align:top;"
+|VAR
+|10
+|1
+|'''STRBonus'''<br />
+|- style="vertical-align:top;"
+|VAR
+|11
+|1
+|'''VITBonus'''<br />
+|- style="vertical-align:top;"
+|VAR
+|12
+|1
+|'''MAGBonus'''<br />
+|- style="vertical-align:top;"
+|VAR
+|13
+|1
+|'''SPRBonus'''<br />
+|- style="vertical-align:top;"
+|VAR
+|14
+|1
+|'''SPDBonus'''<br />
+|- style="vertical-align:top;"
+|VAR
+|15
+|1
+|'''LCKBonus'''<br />
+|- style="vertical-align:top;"
+|ARRAY32
+|16
+|2
+|'''MAGICSLOT[]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|80
+|1
+|'''Command1'''<br />
+|- style="vertical-align:top;"
+|VAR
+|81
+|1
+|'''Command2'''<br />
+|- style="vertical-align:top;"
+|VAR
+|82
+|1
+|'''Command3'''<br />
+|- style="vertical-align:top;"
+|VAR
+|83
+|1
+|'''unk83'''<br />
+|- style="vertical-align:top;"
+|VAR
+|84
+|1
+|'''Ability1'''<br />
+|- style="vertical-align:top;"
+|VAR
+|85
+|1
+|'''Ability2'''<br />
+|- style="vertical-align:top;"
+|VAR
+|86
+|1
+|'''Ability3'''<br />
+|- style="vertical-align:top;"
+|VAR
+|87
+|1
+|'''Ability4'''<br />
+|- style="vertical-align:top;"
+|VAR
+|88
+|2
+|'''GFMask'''<br />
+|- style="vertical-align:top;"
+|VAR
+|90
+|2
+|'''unk90'''<br />
+|- style="vertical-align:top;"
+|ARRAY19
+|92
+|1
+|'''Junction[]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|111
+|1
+|'''unk111'''<br />
+|- style="vertical-align:top;"
+|ARRAY16
+|112
+|2
+|'''GFCompatiblity[]'''<br />
+|- style="vertical-align:top;"
+|VAR
+|144
+|2
+|'''TotalKills'''<br />
+|- style="vertical-align:top;"
+|VAR
+|146
+|2
+|'''TotalDeaths'''<br />
+|- style="vertical-align:top;"
+|VAR
+|148
+|2
+|'''unk148'''<br />
+|- style="vertical-align:top;"
+|VAR
+|150
+|2
+|'''StatusMask'''<br />
+|}
